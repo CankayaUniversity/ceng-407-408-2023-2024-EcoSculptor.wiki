@@ -37,7 +37,7 @@ Games are a set of activities aimed at entertainment, competition and education.
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/16a3c04b-7849-4c70-8484-de5651cd21d1)
 
-**Figure 1:** _Global active gamers over time [2]_ <br />
+**Figure 1:** _Global active gamers over time [2]_
 
 
 As seen in the graph above (Figure 1), according to the latest data, it is known that there are approximately 3.09 billion active video players worldwide and this figure has increased to over 1 billion in just seven years. (32% increase) Additionally, the number of players is expected to reach 3.32 billion in 2024 [2].
