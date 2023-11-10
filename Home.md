@@ -13,9 +13,9 @@ This project is an ecosystem simulation game which includes machine learning. A 
 
 For instance,
 
-If the wolves overhunt and significantly reduce the deer population, the player must help them to keep the ecosystem stable by either increasing the deers' food source or by changing their habitat terrain to keep them away from the wolves.
+- If the wolves overhunt and significantly reduce the deer population, the player must help them to keep the ecosystem stable by either increasing the deers' food source or by changing their habitat terrain to keep them away from the wolves.
 
-There will be a point system where certain acts done by the AIs give the player spendable points. The player should manage these points by spending them carefully to keep the balance of the ecosystem. Some of the things the player can do with these points are; placing food sources and many kinds of animals, spawning creatures that will hunt certain species to stabilize the population, causing natural disasters or miracles to change the world etc.
+- There will be a point system where certain acts done by the AIs give the player spendable points. The player should manage these points by spending them carefully to keep the balance of the ecosystem. Some of the things the player can do with these points are; placing food sources and many kinds of animals, spawning creatures that will hunt certain species to stabilize the population, causing natural disasters or miracles to change the world etc.
 
 The game will end if one or more species disappear.
 
