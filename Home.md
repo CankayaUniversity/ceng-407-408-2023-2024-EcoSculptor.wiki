@@ -1,7 +1,8 @@
-# Members
-## Advisor
+# ceng-407-408-2023-2024-EcoSculptor
+# EcoSculptor
+# Advisor
 [Dr. Abdül Kadir GÖRÜR](https://github.com/abdulkadirgorur)
-## Team Members
+# Team Members
 - [Doğa Melis ERKE 201911026](https://github.com/dogaerke)
 - [Özgün DOĞAN 201911024](https://github.com/ozgundogann)
 - [Emre ERİŞEN 202011069](https://github.com/Emrerisen)
