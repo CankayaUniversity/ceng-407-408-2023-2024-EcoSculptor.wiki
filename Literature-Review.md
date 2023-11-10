@@ -37,25 +37,30 @@ Games are a set of activities aimed at entertainment, competition and education.
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/16a3c04b-7849-4c70-8484-de5651cd21d1)
 
-_ **Figure 1:** _ _Global active gamers over time [2]_
+**Figure 1:** _Global active gamers over time [2]_
+
 
 As seen in the graph above (Figure 1), according to the latest data, it is known that there are approximately 3.09 billion active video players worldwide and this figure has increased to over 1 billion in just seven years. (32% increase) Additionally, the number of players is expected to reach 3.32 billion in 2024 [2].
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/b18b4d01-d79b-4cc0-bfe8-1d644785a4e7)
 
-_ **Figure 2 :** _ _Video Game Device Usage by Age [1]_
+**Figure 2 :** _Video Game Device Usage by Age [1]_
+
 
 Video games attract great attention from people young and old. There has been a lot of interest in video games, especially since the coronavirus became widespread. The figure above (Figure 2) shows the gaming distribution of gen alpha and gen z across mobile, PC and consoles in the US. According to the video game demographic statistics here, interest in mobile games is more intense than others.Thanks to statistics like these, an overview of today's player profile can be provided. In this way, the target audience can be better known in the gaming industry[2].
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/388ead3e-d051-44ab-8207-dc3759fd0b46)
 
-_ **Figure 3 :** _ _Gamer Preferences [2]_
+**Figure 3 :** _Gamer Preferences [2]_
+
 
 According to research conducted in the USA, casual games are among the most popular games with 69%. This corresponds to 1.95 billion gamers globally. Action games and shooter games rank second with 39%, this means 1.21 billion people [2]. (Seen in Figure 3)
 
 According to the data in Figure 4, the video game market is expected to reach a total value of $334.00 billion by 2023. Afterward, it's projected that the revenue will grow annually at a rate of 8.74% between 2023 and 2027, resulting in an estimated market size of $467.00 billion by 2027 [5].
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/0074e120-9582-452a-81e1-61e1a121091b)
 
-_ **Figure 4 :** _ _Revenue [4]_
+**Figure 4 :** _Revenue [4]_
 
 
 # **3. Data / Material & Methodology**
@@ -171,15 +176,19 @@ We've preferred the Unity game engine for several reasons. It's user-friendly, c
 
 ## **4.1. ECOSIM**
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/5ef222da-a89c-4233-bab2-ffe663d0ecd3)
 
-_ **Figure 5:** _ _ECOSIM [12]_
+**Figure 5:** _ECOSIM [12]_
+
 
 This game called ECOSIM is very similar to the ecosystem regulation simulation game we are planning to make. In this game, only the progress of the simulation ecosystem is monitored. The main purpose of this game is to examine whether camera angles can be changed and the ecosystem to remain stable. (Seen in Figure 5)
 
 ## **4.2. Pixel Survivors**
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/7b4bc236-9d6f-4d5c-960e-24c8adcc0b72)
 
-_ **Figure 6 :** _ _Pixel Survivors [13]_
+**Figure 6 :** _Pixel Survivors [13]_
+
 
 This game was released on May 5, 2016. Pixel Survivors is a real time strategy - management game. Create some land and help your initial villagers to survive during the first period of time. Build houses for hosting your citizens, create chicken pens and farms to feed them. Elevate forges and tailors to keep the population well dressed and with the necessary tools for working. Construct mines and foresting towers to get new resources once the surface has been wiped. Improve the efficiency of your work by adding windmills and sawmills. Once you've got a stable village, all you can do is expand your village and try to get a bigger population stable [13]. (Seen in Figure 6)
 
@@ -188,15 +197,19 @@ This game was released on May 5, 2016. Pixel Survivors is a real time strategy -
 
 ## **4.3. WorldBox - God Simulator**
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/9502eacd-609b-44ab-8500-78e484502fa7)
 
-_ **Figure 7:** _ _WorldBox - God Simulator [14]_
+**Figure 7:** _WorldBox - God Simulator [14]_
+
 
 This game was released on September, 2018[15]. This game is an ecosystem - god simulation that covers everything real and unreal that can be done on a living world. There are many factors that can be changed in the game and the game tries to have a balanced structure within itself. Many different scenarios can be imagined and created. It is a very wide game in terms of diversity. The game has generated an average revenue of $9.1 million from the moment it was released until now [16]. (Seen in Figure 7)
 
 ## **4.4. Black & White (Video Game)**
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/bda98479-4a2c-4f26-b87b-e71fa6a12cd6)
 
-_ **Figure 8 :** _ _Black & White (Video Game) [17]_
+**Figure 8 :** _Black & White (Video Game) [17]_
+
 
 This game was released on March 27, 2001. In this game, the player takes on the role of a god overseeing multiple islands inhabited by different populations. Interactions with the game environment involve tasks such as throwing individuals and objects, tapping on houses to wake their occupants, summoning miracles, and performing various actions. Key elements in the narrative include gold and silver scrolls; gold scrolls trigger significant events, including the main storyline, while silver scrolls create minor tasks that yield rewards when completed [17]. (Seen in Figure 8, A Norse village at the beginning. Larger houses support more villagers.)
 
@@ -243,3 +256,4 @@ The gaming industry's rapid growth, fueled by increasing player engagement and e
 [16] Games-Stats.com, "WorldBox - God Simulator – Stats on Steam", 2023. [Online]. Available: [https://games-stats.com/steam/game/worldbox-god-simulator](https://games-stats.com/steam/game/worldbox-god-simulator/). [Accessed 8 November 2023].
 
 [17] Wikipedia, "Black & White (video game)", 2023.[Online]. Available: [https://en.wikipedia.org/wiki/Black\_%26\_White\_(video\_game)#cite\_note-5](https://en.wikipedia.org/wiki/Black_%26_White_(video_game)#cite_note-5). [Accessed 8 November 2023].
+***
