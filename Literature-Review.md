@@ -35,11 +35,13 @@ One notable genre within the gaming sphere is ecosystem simulation games, exempl
 Games are a set of activities aimed at entertainment, competition and education. It allows people to be more creative, improve their strategic skills and also increase their interpersonal interaction and problem-solving abilities. As the interest in games increases around the world and the game market expands, the number of people playing games also increases.
  In 2019, there were over 2.5 billion active players in the world. This number is one billion more than five years ago. According to research, approximately 40% of 8 billion people play video games and it is estimated that there will be 2.8 billion active players worldwide in 2021 [1].
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/16a3c04b-7849-4c70-8484-de5651cd21d1)
 
 _ **Figure 1:** _ _Global active gamers over time [2]_
 
 As seen in the graph above (Figure 1), according to the latest data, it is known that there are approximately 3.09 billion active video players worldwide and this figure has increased to over 1 billion in just seven years. (32% increase) Additionally, the number of players is expected to reach 3.32 billion in 2024 [2].
 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/b18b4d01-d79b-4cc0-bfe8-1d644785a4e7)
 
 _ **Figure 2 :** _ _Video Game Device Usage by Age [1]_
 
