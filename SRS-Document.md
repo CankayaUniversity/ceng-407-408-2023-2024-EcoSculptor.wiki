@@ -4,7 +4,7 @@
 
 [**2. Introduction**](#2-introduction)
 
-> [2.1 Purpose ](#21-purpose)
+> [2.1. Purpose ](#21-purpose)
 
 > [2.2. Scope of this project](#22-scope-of-this-project)
 
@@ -38,13 +38,13 @@
 
 > [4.2. Functional Requirements](#42-functional-requirements)
 
->> [4.2.1 Main Menu Use Case](#421-main-menu-use-case)
+>> [4.2.1. Main Menu Use Case](#421-main-menu-use-case)
 
->> [4.2.2 Settings Menu Use Case](#422-settings-menu-use-case)
+>> [4.2.2. Settings Menu Use Case](#422-settings-menu-use-case)
 
->> [4.2.3 Gameplay Use Case](#423-gameplay-use-case)
+>> [4.2.3. Gameplay Use Case](#423-gameplay-use-case)
 
->> [4.2.4 In-Game Settings Menu Use Case](#424-in-game-settings-menu-use-case)
+>> [4.2.4. In-Game Settings Menu Use Case](#424-in-game-settings-menu-use-case)
 
 > [4.3. Performance Requirement](#43-performance-requirement)
 
@@ -122,36 +122,16 @@ complexities of a living ecosystem in real time.
 
 ## 2.3. Glossary
 
-  -----------------------------------------------------------------------
-  Term                     Definition
-  -----------------------------------------------------------------------
-  Machine learning         Machine learning is a branch of AI where
-                           computers learn from data to make decisions or
-                           predictions without explicit programming.
+| Term | Definition |
+| --- | --- |
+| Machine learning | Machine learning is a branch of AI where computers learn from data to make decisions or predictions without explicit programming. |
+| Real-time | Real-time refers to the immediate processing and updating of information, enabling actions or responses without noticeable delay. |
+| Autonomous | Autonomous means the ability to operate independently and self-govern without external control or guidance. |
+| Virtual Environment | A computer-generated simulation that replicates aspects of the real world, in this context, representing a natural ecosystem. |
+| Data Specific to Species | Information unique to each organism in the virtual environment, generated through machine learning algorithms. |
+| Entities | Living organisms within the virtual ecosystem, including both prey and predators. |
+| Three-Dimensional Ecosystem Simulation Game | A genre of game that replicates the dynamics of a real-world ecosystem in a virtual, three-dimensional space. |
 
-  Real-time                Real-time refers to the immediate processing
-                           and updating of information, enabling actions
-                           or responses without noticeable delay.
-
-  Autonomous               Autonomous means the ability to operate
-                           independently and self-govern without external
-                           control or guidance.
-
-  Virtual Environment      A computer-generated simulation that
-                           replicates aspects of the real world, in this
-                           context, representing a natural ecosystem.
-
-  Data Specific to Species Information unique to each organism in the
-                           virtual environment, generated through machine
-                           learning algorithms.
-
-  Entities                 Living organisms within the virtual ecosystem,
-                           including both prey and predators.
-
-  Three-Dimensional        A genre of game that replicates the dynamics
-  Ecosystem Simulation     of a real-world ecosystem in a virtual,
-  Game                     three-dimensional space.
-  -----------------------------------------------------------------------
 
 ## 2.4. Overview of the document
 
@@ -186,23 +166,23 @@ intelligence and to formulate strategies accordingly.
 
 ### 3.1.1. Development Methodology
 
-In our project, we\'ve opted for the Scrum methodology, an agile
-approach that\'s all about making progress step by step. Here\'s how it
+In our project, we've opted for the Scrum methodology, an agile
+approach that's all about making progress step by step. Here's how it
 works for us: we divide our main tasks into weekly sprints, and each
 sprint corresponds to our weekly meeting with the teacher. Our meetings
-are super important because that\'s when the teacher, who plays the
+are super important because that's when the teacher, who plays the
 roles of both the product owner and scrum master, gives us the
 requirements, manages the team, and helps us out with anything we need.
 As the development team, we work on our tasks throughout the week, and
 each task has its own story points and risk points. To keep things
 running smoothly, we have short daily meetings that last no more than 15
 minutes. These quick check-ins help us sync up, tackle any challenges,
-and make sure we\'re on the right track. The benefits of using Scrum in
+and make sure we're on the right track. The benefits of using Scrum in
 our educational setting is that it brings several advantages. The short
 sprints and regular feedback loops make it easy for us to adapt to
 changes. Plus, our weekly meetings mean that any problems can be sorted
 out quickly. This way, we can create quality outcomes within our weekly
-schedule. At the end of each week, we present what we\'ve completed to
+schedule. At the end of each week, we present what we've completed to
 the teacher for validation, kind of like showing off our progress in a
 sprint. Considering all of this, Scrum seems like the perfect fit for
 our collaborative project between us students and the teacher. It gives
@@ -218,33 +198,33 @@ tutorial and a help menu for guidance.
 
 ## 3.3. Constraints 
 
-1.  **Platform Compatibility:**
+**1.  Platform Compatibility:**
 
 -   Limited to compatibility with Windows 7 or later and MacOS initially, with future consideration for Linux.
 
 -   Performance is constrained by minimum hardware specifications.
 
-2.  **Development Methodology:**
+**2.  Development Methodology:**
 
 -   The project is managed under the Scrum methodology.
 
-3.  **User Characteristics:**
+**3.  User Characteristics:**
 
 -   Users are expected to possess basic computer skills.
 
-4.  **Environmental and Ethical Considerations:**
+**4.  Environmental and Ethical Considerations:**
 
 -   Educational focus is prioritized.
 
 -   Adherence to ethical standards is a constraint.
 
-5.  **Software and System Interface:**
+**5.  Software and System Interface:**
 
 -   Heavy reliance is placed on Unity3D, compatibility issues or limitations may impact development.
 
 -   Initial development targets Windows and MacOS, efforts for cross-platform compatibility come with constraints.
 
-6.  **Performance:**
+**6.  Performance:**
 
 -   Performance is constrained by the specified minimum system requirements.
 
@@ -254,7 +234,7 @@ tutorial and a help menu for guidance.
 
 ### 4.1.1. User Interfaces 
 
-The user interface will be worked on Unity. The game\'s user interface
+The user interface will be worked on Unity. The game's user interface
 has been designed with a focus on user-friendliness and simplicity.
 
 In Figure 1, the main menu presents options such as "New Game", "Load
@@ -271,18 +251,15 @@ Button". Selecting one of these buttons reveals corresponding options
 labeled "Selected Button Options", enabling players to seamlessly add
 new objects to the ecosystem.
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/4c82b2ec-9a89-46cb-8f8c-6e7072728ad9)
+<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/4c82b2ec-9a89-46cb-8f8c-6e7072728ad9)
+<br> _**Figure 1:** Main Menu of EcoSculptor [2]_ 
 
-_**Figure 1:** Main Menu of EcoSculptor [2]_
 
+<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/66c4af6b-9ef6-4835-9687-2066ae9c6b4f)
+<br> _**Figure 2:** Settings of EcoSculptor [2]_ 
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/66c4af6b-9ef6-4835-9687-2066ae9c6b4f)
-
-_**Figure 2:** Settings of EcoSculptor [2]_
-
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/db3de2a4-04bf-4116-abaa-23b4dca5e533)
-
-_**Figure 3:** User Interface of EcoSculptor [2]_
+<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/db3de2a4-04bf-4116-abaa-23b4dca5e533)
+<br> _**Figure 3:** User Interface of EcoSculptor [2]_ 
 
 ### 4.1.2. Hardware Interfaces 
 
@@ -291,15 +268,13 @@ interface buttons for an optimal gaming experience.PC devices running
 Windows or other compatible operating systems are required to play the
 game.
 
-1.  EcoSculptor should respond to the input of the PC\'s keyboard for
-    > essential gameplay functions.
+1.  EcoSculptor should respond to the input of the PC's keyboard for essential gameplay functions.
 
-2.  EcoSculptor should respond to the input of the PC\'s mouse for
-    > navigation and interaction within the game.
+2.  EcoSculptor should respond to the input of the PC's mouse for navigation and interaction within the game.
 
 ### 4.1.3. Software Interfaces 
 
-1.  **Operating System Compatibility:**
+**1.  Operating System Compatibility:**
 
 EcoSculptor is developed as a computer game, ensuring compatibility with
 major desktop operating systems such as Windows, macOS, and Linux.
@@ -307,15 +282,15 @@ Unity3D, used as the primary game development engine for EcoSculptor,
 provides a framework for UI creation, rendering intricate in-game
 animations, and managing core game mechanics.
 
-2.  **Physics Computations:**
+**2.  Physics Computations:**
 
 Unity3D is employed to handle physics computations throughout the game,
 ensuring realistic and immersive interactions between in-game elements.
-Object Collisions and Interactions: Unity3D\'s capabilities are
+Object Collisions and Interactions: Unity3D's capabilities are
 harnessed for managing object collisions and interactions within the
 EcoSculptor game environment.
 
-3.  **Character and Object Animations:**
+**3.  Character and Object Animations:**
 
 The Unity3D game engine takes charge of animating characters and objects
 within EcoSculptor, allowing for fluid and visually appealing movements
@@ -330,7 +305,7 @@ be run on Windows and MacOS operating systems.
 
 ### 4.2.1 Main Menu Use Case
 
-**[Use Case]{.underline}**:
+**Use Case:**
 
 -   New Game
 
@@ -340,36 +315,30 @@ be run on Windows and MacOS operating systems.
 
 -   Exit
 
-**[Use Case Diagram:]{.underline}**
+**Use Case Diagram:**
 
-![](vertopal_62eb51f8cd9a4b1d86feca42bc102127/media/image5.png){width="5.245792869641295in"
-height="6.494792213473316in"}
+<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/44079249-20e9-49eb-84d5-f9b6c4edbdc0)
+<br> _**Figure 4**: Main Menu Use Case [1]_
 
-**Figure 4**: Main Menu Use Case \[1\]
-
-**[Brief Description:]{.underline}**
+**Brief Description:**
 
 The use case diagram illustrates a main menu where users can choose from
 various options to interact with the system. The main menu offers the
 following functionalities: New game, load game, settings, exit.
 
-**[Initial Step by Step Description:]{.underline}**
+**Initial Step by Step Description:**
 
-1.  New Game: If a player selects the\"New Game\" button, she/he starts
-    > a new gaming session.
+1.  New Game: If a player selects the "New Game" button, she/he starts a new gaming session.
 
-2.  Load Game: If the participant chooses the \"Load Game\" button, a
-    > menu displaying saved game sessions appears.
+2.  Load Game: If the participant chooses the "Load Game" button, a menu displaying saved game sessions appears.
 
-3.  Settings: If the player selects the \"Settings\" button, a
-    > configuration panel is presented on the screen.
+3.  Settings: If the player selects the "Settings" button, a configuration panel is presented on the screen.
 
-4.  Exit: If the participant selects the \"Exit\" button, the current
-    > game or session comes to an end.
+4.  Exit: If the participant selects the "Exit" button, the current game or session comes to an end.
 
 ### 4.2.2 Settings Menu Use Case
 
-**[Use Case]{.underline}**:
+**Use Case:**
 
 -   Music Volume
 
@@ -381,28 +350,25 @@ following functionalities: New game, load game, settings, exit.
 
 -   Save
 
-**[Use Case Diagram:]{.underline}**
+**Use Case Diagram:**
 
-![](vertopal_62eb51f8cd9a4b1d86feca42bc102127/media/image1.png){width="4.911458880139983in"
-height="6.144685039370079in"}
+<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/2ed6b195-ac32-4df1-a25e-017eacd8bebf)
+<br> _**Figure 5:** Settings Menu Use Case [1]_
 
-**Figure 5:** Settings Menu Use Case \[1\]
-
-**[Brief Description:]{.underline}**
+**Brief Description:**
 
 The use case diagram outlines a settings menu where users can control
 Music Volume, Resolution, and Display Mode. They have the options to
 Cancel changes or Save modifications, providing a straightforward
 interface for adjusting preferences within the system.
 
-**[Initial Step by Step Description:]{.underline}**
+**Initial Step by Step Description:**
 
 1.  Music Volume: The user can change the music volume.
 
-2.  Resolution Button: To change the game\'s resolution to fit your pc.
+2.  Resolution Button: To change the game's resolution to fit your pc.
 
-3.  Display Mode: Participants selects fullscreen or windowed mode of
-    > the game.
+3.  Display Mode: Participants selects fullscreen or windowed mode of the game.
 
 4.  Cancel Button: To cancel the changes made.
 
@@ -410,7 +376,7 @@ interface for adjusting preferences within the system.
 
 ### 4.2.3 Gameplay Use Case
 
-**[Use Case]{.underline}**:
+**Use Case:**
 
 -   Resource Data
 
@@ -432,83 +398,54 @@ interface for adjusting preferences within the system.
 
 -   Selected Button Option
 
-**[Use Case Diagram:]{.underline}**
+**Use Case Diagram:**
 
-![](vertopal_62eb51f8cd9a4b1d86feca42bc102127/media/image3.png){width="4.649389763779528in"
-height="5.838542213473316in"}
+<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/765153a0-4ca7-4e0c-b500-7ad508becb58)
+<br> **Figure 6:** Gameplay Use Case [1]
 
-**Figure 6:** Gameplay Use Case \[1\]
+**Brief Description:**
 
-**[Brief Description:]{.underline}**
-
-In the Gameplay use case section, we utilize \"Source Data\" to access
+In the Gameplay use case section, we utilize "Source Data" to access
 information about our basic resources, guiding our actions based on this
-information. \"Each Animal Population Data\" provides details on the
-quantity of each animal species in our ecosystem. \"Specialized Tiles
-Data\" offers a count indicating whether each existing tile is special
-or not. \"Timeline and Minimap\" keep track of players\' progress and
-assist in navigating the environment. The \"Stop-Start\" feature
-empowers players to control the pace of the game, while \"Game
-Settings\" contains the same main menu features. The \"Animals Button\"
+information. "Each Animal Population Data" provides details on the
+quantity of each animal species in our ecosystem. "Specialized Tiles
+Data" offers a count indicating whether each existing tile is special
+or not. "Timeline and Minimap" keep track of players' progress and
+assist in navigating the environment. The "Stop-Start" feature
+empowers players to control the pace of the game, while "Game
+Settings" contains the same main menu features. The "Animals Button"
 reveals the desired animal species for addition and the associated
-costs. Similarly, the \"Tile Button\" displays preferred tile types and
-their respective costs for ecosystem incorporation. The \"Abilities
-Button\" showcases the player\'s features and their associated costs.
-The \"Selected Button Option\" serves as a preview for all selections
+costs. Similarly, the "Tile Button" displays preferred tile types and
+their respective costs for ecosystem incorporation. The "Abilities
+Button" showcases the player's features and their associated costs.
+The "Selected Button Option" serves as a preview for all selections
 made.
 
-**[Initial Step by Step Description:]{.underline}**
+**Initial Step by Step Description:**
 
-1.  Resource Data: Players can review the \"Resource Data\" to see
-    > detailed information about life essence and elemental essence.
+1.  Resource Data: Players can review the "Resource Data" to see detailed information about life essence and elemental essence.
 
-2.  Each Animal Population Data: Players navigate to the \"Each Animal
-    > Population Data\" section, where they can obtain specific details
-    > on the quantity and distribution of each animal species within the
-    > game ecosystem.
+2.  Each Animal Population Data: Players navigate to the "Each Animal Population Data" section, where they can obtain specific details on the quantity and distribution of each animal species within the game ecosystem.
 
-3.  Specialized Tiles Data: Users examine the \"Specialized Tiles Data\"
-    > to assess the categorization of each tile in the game as either
-    > special or regular, offering insights into the strategic
-    > significance of various areas.
+3.  Specialized Tiles Data: Users examine the "Specialized Tiles Data" to assess the categorization of each tile in the game as either special or regular, offering insights into the strategic significance of various areas.
 
-4.  Timeline & Minimap: The \"Timeline & Minimap\" feature allows
-    > players to keep track of their in-game progress and navigate the
-    > environment efficiently, ensuring they are aware of the broader
-    > game context.
+4.  Timeline & Minimap: The "Timeline & Minimap" feature allows players to keep track of their in-game progress and navigate the environment efficiently, ensuring they are aware of the broader game context.
 
-5.  Stop-Start: The \"Stop-Start\" functionality empowers players to
-    > control the pace of the game, allowing them to pause or resume
-    > gameplay based on their strategic needs or real-life
-    > interruptions.
+5.  Stop-Start: The "Stop-Start" functionality empowers players to control the pace of the game, allowing them to pause or resume gameplay based on their strategic needs or real-life interruptions.
 
-6.  In-Game Settings: Accessing the \"In-Game Settings\" option opens up
-    > a menu with various features, including settings related to
-    > graphics, sound, and resolution, providing players with
-    > customization options.
+6.  In-Game Settings: Accessing the "In-Game Settings" option opens up a menu with various features, including settings related to graphics, sound, and resolution, providing players with customization options.
 
-7.  Animals Button: Clicking on the \"Animals Button\" reveals a menu
-    > displaying available animal species for addition to the ecosystem.
-    > It also provides information on associated costs and requirements
-    > for each species.
+7.  Animals Button: Clicking on the "Animals Button" reveals a menu displaying available animal species for addition to the ecosystem. It also provides information on associated costs and requirements for each species.
 
-8.  Tile Button: Selecting the \"Tile Button\" displays a menu
-    > showcasing different types of tiles that players can incorporate
-    > into their ecosystem. Information on costs and benefits associated
-    > with each tile type is presented.
+8.  Tile Button: Selecting the "Tile Button" displays a menu showcasing different types of tiles that players can incorporate into their ecosystem. Information on costs and benefits associated with each tile type is presented.
 
-9.  Abilities Button: The \"Abilities Button\" allows players to use
-    > their unique in-game features and abilities. It provides details
-    > on the costs and effects of activating each ability.
+9.  Abilities Button: The "Abilities Button" allows players to use their unique in-game features and abilities. It provides details on the costs and effects of activating each ability.
 
-10. Selected Button Option: The \"Selected Button Option\" serves as a
-    > preview, allowing players to review and confirm their choices for
-    > animals, tiles, and abilities before finalizing their selections
-    > in the game.
+10. Selected Button Option: The "Selected Button Option" serves as a preview, allowing players to review and confirm their choices for animals, tiles, and abilities before finalizing their selections in the game.
 
 ### 4.2.4 In-Game Settings Menu Use Case
 
-**[Use Case]{.underline}**:
+**Use Case:**
 
 -   Music Volume
 
@@ -522,14 +459,12 @@ made.
 
 -   Quit Game
 
-**[Use Case Diagram:]{.underline}**
+**Use Case Diagram:**
 
-![](vertopal_62eb51f8cd9a4b1d86feca42bc102127/media/image2.png){width="6.267716535433071in"
-height="7.555555555555555in"}
+<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/aedc8d02-7ea7-49ea-915e-21c39ad4ec1e)
+<br> **Figure 7:** In-Game Settings Menu Use Case [1]
 
-**Figure 7:** In-Game Settings Menu Use Case \[1\]
-
-**[Brief Description:]{.underline}**
+**Brief Description:**
 
 The use case diagram outlines a settings menu where users can control
 Music Volume, Resolution, and Display Mode. They have the options to
@@ -537,114 +472,92 @@ Cancel changes or Save modifications and to quit their current game
 session, providing a straightforward interface for adjusting preferences
 within the system.
 
-**[Initial Step by Step Description:]{.underline}**
+**Initial Step by Step Description:**
 
 1.  Music Volume: The user can change the music volume.
 
-2.  Resolution Button: To change the game\'s resolution to fit your pc.
+2.  Resolution Button: To change the game's resolution to fit your pc.
 
-3.  Display Mode: Participants selects fullscreen or windowed mode of
-    > the game.
+3.  Display Mode: Participants selects fullscreen or windowed mode of the game.
 
 4.  Cancel Button: To cancel the changes made.
 
 5.  Save Button: To save the changes made.
 
-6.  Quit Game: The \"Quit Game\" button navigates the player to the main
-    > menu.
+6.  Quit Game: The "Quit Game" button navigates the player to the main menu.
 
 ## 4.3. Performance Requirement
 
 Smooth and latency-free simulation visuals are crucial for maintaining a
 high level of immersion, and achieving this depends on various aspects
-of the user\'s PC. The minimum requirements include:
+of the user's PC. The minimum requirements include:
 
 1.  **OS:** Windows 7 or better
 
-2.  **Processor:** Intel i5 3.1 Ghz Quad core
+2.  **Processor:** Intel i5 3.1 Ghz Quad Core
 
 3.  **Memory:** 2 GB RAM
 
 4.  **Graphics:** Nvidia GTX 660 / Radeon HD 7800 or better
 
-5.  **Recommended display resolution:** 1440x900
+5.  **Recommended Display Resolution:** 1440x900
 
 ## 4.4. Software System Attributes
 
 ### 4.4.1. Reliability
 
-> The game should be able to handle a moderate level of user
-> interactions and interventions without crashes or significant
-> disruptions.
+The game should be able to handle a moderate level of user interactions and interventions without crashes or significant disruptions.
 
 ### 4.4.2. Availability
 
-> The game should be available for play whenever the user desires.
-> Personal computer of the user should serve all the time.
+The game should be available for play whenever the user desires. Personal computer of the user should serve all the time.
 
 ### 4.4.3. Maintainability 
 
-> The game should be designed in a modular and scalable manner to
-> facilitate future updates and expansions.
+The game should be designed in a modular and scalable manner to facilitate future updates and expansions.
 
 ### 4.4.4. Portability 
 
-> EcoSculptor is initially developed for Windows and MacOS operating
-> systems. However, efforts will be made to ensure portability to other
-> platforms, such as Linux, in the future. The use of Unity3D as the
-> game development engine facilitates cross-platform compatibility, and
-> additional testing on different operating systems will be conducted to
-> verify and optimize performance.
+EcoSculptor is initially developed for Windows and MacOS operating systems. However, efforts will be made to ensure portability to other platforms, such as Linux, in the future. The use of Unity3D as the game development engine facilitates cross-platform compatibility, and additional testing on different operating systems will be conducted to verify and optimize performance.
 
 ### 4.4.5. Scalability
 
-> While scalability is important to accommodate potential expansions and
-> updates, the primary focus is on optimizing the game for the best
-> performance on the user\'s system.
+While scalability is important to accommodate potential expansions and updates, the primary focus is on optimizing the game for the best performance on the user's system.
 
 ### 4.4.6. Usability 
 
-> Usability is a key aspect of EcoSculptor, especially considering its
-> educational nature. The user interface should be intuitive and
-> user-friendly, with clear instructions and tutorials available to
-> guide new players.
+Usability is a key aspect of EcoSculptor, especially considering its educational nature. The user interface should be intuitive and user-friendly, with clear instructions and tutorials available to guide new players.
 
 ## 4.5. Safety Requirement
 
-1.  **Health Considerations:**
+**1.  Health Considerations:**
 
--   Features should be implemented to prevent eye strain and fatigue by
-    > encouraging regular breaks during gameplay.
+-   Features should be implemented to prevent eye strain and fatigue by encouraging regular breaks during gameplay.
 
-2.  **Content Appropriateness:**
+**2.  Content Appropriateness:**
 
--   Age-appropriate game content should be ensured, avoiding violent or
-    > disturbing imagery.
+-   Age-appropriate game content should be ensured, avoiding violent or disturbing imagery.
 
 -   User controls should be provided for adjusting content sensitivity.
 
-3.  **Online Safety:**
+**3.  Online Safety:**
 
--   Strong security measures should be implemented to protect user data
-    > and privacy.
+-   Strong security measures should be implemented to protect user data and privacy.
 
--   Features for preventing and reporting inappropriate behavior during
-    > online interactions should be included.
+-   Features for preventing and reporting inappropriate behavior during online interactions should be included.
 
-4.  **Emergency Exit:**
+**4.  Emergency Exit:**
 
--   A clear and easily accessible emergency exit option should be
-    > provided in the user interface for users to exit the game
-    > promptly.
+-   A clear and easily accessible emergency exit option should be provided in the user interface for users to exit the game promptly.
 
-# 5.References
+# 5. References
 
-\[1\] Lucidchart, ''Welcome to Lucidchart: Online Diagram Software &
-Visual Solution. Lucidchart'', 2023. \[Online\]. Available:
-[[https://www.lucidchart.com]{.underline}](https://www.lucidchart.com/)
-\[Accessed 8 November 2023\].
+[1] Lucidchart, ''Welcome to Lucidchart: Online Diagram Software &
+Visual Solution. Lucidchart'', 2023. [Online]. Available:
+[https://www.lucidchart.com](https://www.lucidchart.com)
+[Accessed 8 November 2023].
 
-\[2\] Canva, 2023. \[Online\]. Available:
-[[https://www.canva.com]{.underline}](https://www.canva.com) \[Accessed
-15 November 2023\].
+[2] Canva, 2023. [Online]. Available:
+[https://www.canva.com](https://www.canva.com) [Accessed
+15 November 2023].
 
