@@ -248,15 +248,15 @@ Button". Selecting one of these buttons reveals corresponding options
 labeled "Selected Button Options", enabling players to seamlessly add
 new objects to the ecosystem.
 
-<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/4c82b2ec-9a89-46cb-8f8c-6e7072728ad9)
-<br> _**Figure 1:** Main Menu of EcoSculptor [2]_ 
+<br>![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/4c82b2ec-9a89-46cb-8f8c-6e7072728ad9)
+<br>_**Figure 1:** Main Menu of EcoSculptor [2]_ 
 
 
-<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/66c4af6b-9ef6-4835-9687-2066ae9c6b4f)
-<br> _**Figure 2:** Settings of EcoSculptor [2]_ 
+<br>![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/66c4af6b-9ef6-4835-9687-2066ae9c6b4f)
+<br>_**Figure 2:** Settings of EcoSculptor [2]_ 
 
-<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/db3de2a4-04bf-4116-abaa-23b4dca5e533)
-<br> _**Figure 3:** User Interface of EcoSculptor [2]_ 
+<br>![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/db3de2a4-04bf-4116-abaa-23b4dca5e533)
+<br>_**Figure 3:** User Interface of EcoSculptor [2]_ 
 
 ### 4.1.2. Hardware Interfaces 
 
@@ -310,10 +310,10 @@ be run on Windows and MacOS operating systems.
 
 **Use Case Diagram:**
 
-<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/44079249-20e9-49eb-84d5-f9b6c4edbdc0)
-<br> _**Figure 4**: Main Menu Use Case [1]_
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/44079249-20e9-49eb-84d5-f9b6c4edbdc0)
+<br>_**Figure 4**: Main Menu Use Case [1]_
 
-**Brief Description:**
+<br>**Brief Description:**
 
 The use case diagram illustrates a main menu where users can choose from
 various options to interact with the system. The main menu offers the
@@ -321,10 +321,10 @@ following functionalities: New game, load game, settings, exit.
 
 **Initial Step by Step Description:**
 
-1.  New Game: If a player selects the "New Game" button, she/he starts a new gaming session.
-2.  Load Game: If the participant chooses the "Load Game" button, a menu displaying saved game sessions appears.
-3.  Settings: If the player selects the "Settings" button, a configuration panel is presented on the screen.
-4.  Exit: If the participant selects the "Exit" button, the current game or session comes to an end.
+**1.  New Game:** If a player selects the "New Game" button, she/he starts a new gaming session.
+**2.  Load Game:** If the participant chooses the "Load Game" button, a menu displaying saved game sessions appears.
+**3.  Settings:** If the player selects the "Settings" button, a configuration panel is presented on the screen.
+**4.  Exit:** If the participant selects the "Exit" button, the current game or session comes to an end.
 
 ### 4.2.2 Settings Menu Use Case
 
@@ -338,10 +338,10 @@ following functionalities: New game, load game, settings, exit.
 
 **Use Case Diagram:**
 
-<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/2ed6b195-ac32-4df1-a25e-017eacd8bebf)
-<br> _**Figure 5:** Settings Menu Use Case [1]_
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/2ed6b195-ac32-4df1-a25e-017eacd8bebf)
+<br>_**Figure 5:** Settings Menu Use Case [1]_
 
-**Brief Description:**
+<br>**Brief Description:**
 
 The use case diagram outlines a settings menu where users can control
 Music Volume, Resolution, and Display Mode. They have the options to
@@ -350,11 +350,11 @@ interface for adjusting preferences within the system.
 
 **Initial Step by Step Description:**
 
-1.  Music Volume: The user can change the music volume.
-2.  Resolution Button: To change the game's resolution to fit your pc.
-3.  Display Mode: Participants selects fullscreen or windowed mode of the game.
-4.  Cancel Button: To cancel the changes made.
-5.  Save Button: To save the changes made.
+**1.  Music Volume:** The user can change the music volume.
+**2.  Resolution Button:** To change the game's resolution to fit your pc.
+**3.  Display Mode:** Participants selects fullscreen or windowed mode of the game.
+**4.  Cancel Button:** To cancel the changes made.
+**5.  Save Button:** To save the changes made.
 
 ### 4.2.3 Gameplay Use Case
 
@@ -373,10 +373,10 @@ interface for adjusting preferences within the system.
 
 **Use Case Diagram:**
 
-<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/765153a0-4ca7-4e0c-b500-7ad508becb58)
-<br> **Figure 6:** Gameplay Use Case [1]
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/765153a0-4ca7-4e0c-b500-7ad508becb58)
+<br>**Figure 6:** Gameplay Use Case [1]
 
-**Brief Description:**
+<br>**Brief Description:**
 
 In the Gameplay use case section, we utilize "Source Data" to access
 information about our basic resources, guiding our actions based on this
@@ -420,10 +420,10 @@ made.
 
 **Use Case Diagram:**
 
-<br> ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/aedc8d02-7ea7-49ea-915e-21c39ad4ec1e)
-<br> **Figure 7:** In-Game Settings Menu Use Case [1]
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/aedc8d02-7ea7-49ea-915e-21c39ad4ec1e)
+<br>**Figure 7:** In-Game Settings Menu Use Case [1]
 
-**Brief Description:**
+<br>**Brief Description:**
 
 The use case diagram outlines a settings menu where users can control
 Music Volume, Resolution, and Display Mode. They have the options to
@@ -433,12 +433,12 @@ within the system.
 
 **Initial Step by Step Description:**
 
-1.  Music Volume: The user can change the music volume.
-2.  Resolution Button: To change the game's resolution to fit your pc.
-3.  Display Mode: Participants selects fullscreen or windowed mode of the game.
-4.  Cancel Button: To cancel the changes made.
-5.  Save Button: To save the changes made.
-6.  Quit Game: The "Quit Game" button navigates the player to the main menu.
+**1.  Music Volume:** The user can change the music volume.
+**2.  Resolution Button:** To change the game's resolution to fit your pc.
+**3.  Display Mode:** Participants selects fullscreen or windowed mode of the game.
+**4.  Cancel Button:** To cancel the changes made.
+**5.  Save Button:** To save the changes made.
+**6.  Quit Game:** The "Quit Game" button navigates the player to the main menu.
 
 ## 4.3. Performance Requirement
 
