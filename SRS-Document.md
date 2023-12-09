@@ -201,7 +201,6 @@ tutorial and a help menu for guidance.
 **1.  Platform Compatibility:**
 
 -   Limited to compatibility with Windows 7 or later and MacOS initially, with future consideration for Linux.
-
 -   Performance is constrained by minimum hardware specifications.
 
 **2.  Development Methodology:**
@@ -215,13 +214,11 @@ tutorial and a help menu for guidance.
 **4.  Environmental and Ethical Considerations:**
 
 -   Educational focus is prioritized.
-
 -   Adherence to ethical standards is a constraint.
 
 **5.  Software and System Interface:**
 
 -   Heavy reliance is placed on Unity3D, compatibility issues or limitations may impact development.
-
 -   Initial development targets Windows and MacOS, efforts for cross-platform compatibility come with constraints.
 
 **6.  Performance:**
@@ -269,7 +266,6 @@ Windows or other compatible operating systems are required to play the
 game.
 
 1.  EcoSculptor should respond to the input of the PC's keyboard for essential gameplay functions.
-
 2.  EcoSculptor should respond to the input of the PC's mouse for navigation and interaction within the game.
 
 ### 4.1.3. Software Interfaces 
@@ -308,11 +304,8 @@ be run on Windows and MacOS operating systems.
 **Use Case:**
 
 -   New Game
-
 -   Load Game
-
 -   Settings
-
 -   Exit
 
 **Use Case Diagram:**
@@ -329,11 +322,8 @@ following functionalities: New game, load game, settings, exit.
 **Initial Step by Step Description:**
 
 1.  New Game: If a player selects the "New Game" button, she/he starts a new gaming session.
-
 2.  Load Game: If the participant chooses the "Load Game" button, a menu displaying saved game sessions appears.
-
 3.  Settings: If the player selects the "Settings" button, a configuration panel is presented on the screen.
-
 4.  Exit: If the participant selects the "Exit" button, the current game or session comes to an end.
 
 ### 4.2.2 Settings Menu Use Case
@@ -341,13 +331,9 @@ following functionalities: New game, load game, settings, exit.
 **Use Case:**
 
 -   Music Volume
-
 -   Resolution
-
 -   Display Mode
-
 -   Cancel
-
 -   Save
 
 **Use Case Diagram:**
@@ -365,13 +351,9 @@ interface for adjusting preferences within the system.
 **Initial Step by Step Description:**
 
 1.  Music Volume: The user can change the music volume.
-
 2.  Resolution Button: To change the game's resolution to fit your pc.
-
 3.  Display Mode: Participants selects fullscreen or windowed mode of the game.
-
 4.  Cancel Button: To cancel the changes made.
-
 5.  Save Button: To save the changes made.
 
 ### 4.2.3 Gameplay Use Case
@@ -379,23 +361,14 @@ interface for adjusting preferences within the system.
 **Use Case:**
 
 -   Resource Data
-
 -   Each Animal Population Data
-
 -   Specialized Tiles Data
-
 -   Timeline & Minimap
-
 -   Stop-Start
-
 -   In-Game Settings
-
 -   Animals Button
-
 -   Tile Button
-
 -   Abilities Button
-
 -   Selected Button Option
 
 **Use Case Diagram:**
@@ -424,23 +397,14 @@ made.
 **Initial Step by Step Description:**
 
 1.  Resource Data: Players can review the "Resource Data" to see detailed information about life essence and elemental essence.
-
 2.  Each Animal Population Data: Players navigate to the "Each Animal Population Data" section, where they can obtain specific details on the quantity and distribution of each animal species within the game ecosystem.
-
 3.  Specialized Tiles Data: Users examine the "Specialized Tiles Data" to assess the categorization of each tile in the game as either special or regular, offering insights into the strategic significance of various areas.
-
 4.  Timeline & Minimap: The "Timeline & Minimap" feature allows players to keep track of their in-game progress and navigate the environment efficiently, ensuring they are aware of the broader game context.
-
 5.  Stop-Start: The "Stop-Start" functionality empowers players to control the pace of the game, allowing them to pause or resume gameplay based on their strategic needs or real-life interruptions.
-
 6.  In-Game Settings: Accessing the "In-Game Settings" option opens up a menu with various features, including settings related to graphics, sound, and resolution, providing players with customization options.
-
 7.  Animals Button: Clicking on the "Animals Button" reveals a menu displaying available animal species for addition to the ecosystem. It also provides information on associated costs and requirements for each species.
-
 8.  Tile Button: Selecting the "Tile Button" displays a menu showcasing different types of tiles that players can incorporate into their ecosystem. Information on costs and benefits associated with each tile type is presented.
-
 9.  Abilities Button: The "Abilities Button" allows players to use their unique in-game features and abilities. It provides details on the costs and effects of activating each ability.
-
 10. Selected Button Option: The "Selected Button Option" serves as a preview, allowing players to review and confirm their choices for animals, tiles, and abilities before finalizing their selections in the game.
 
 ### 4.2.4 In-Game Settings Menu Use Case
@@ -448,15 +412,10 @@ made.
 **Use Case:**
 
 -   Music Volume
-
 -   Resolution
-
 -   Display Mode
-
 -   Save
-
 -   Cancel
-
 -   Quit Game
 
 **Use Case Diagram:**
@@ -475,15 +434,10 @@ within the system.
 **Initial Step by Step Description:**
 
 1.  Music Volume: The user can change the music volume.
-
 2.  Resolution Button: To change the game's resolution to fit your pc.
-
 3.  Display Mode: Participants selects fullscreen or windowed mode of the game.
-
 4.  Cancel Button: To cancel the changes made.
-
 5.  Save Button: To save the changes made.
-
 6.  Quit Game: The "Quit Game" button navigates the player to the main menu.
 
 ## 4.3. Performance Requirement
@@ -493,13 +447,9 @@ high level of immersion, and achieving this depends on various aspects
 of the user's PC. The minimum requirements include:
 
 1.  **OS:** Windows 7 or better
-
 2.  **Processor:** Intel i5 3.1 Ghz Quad Core
-
 3.  **Memory:** 2 GB RAM
-
 4.  **Graphics:** Nvidia GTX 660 / Radeon HD 7800 or better
-
 5.  **Recommended Display Resolution:** 1440x900
 
 ## 4.4. Software System Attributes
@@ -537,13 +487,11 @@ Usability is a key aspect of EcoSculptor, especially considering its educational
 **2.  Content Appropriateness:**
 
 -   Age-appropriate game content should be ensured, avoiding violent or disturbing imagery.
-
 -   User controls should be provided for adjusting content sensitivity.
 
 **3.  Online Safety:**
 
 -   Strong security measures should be implemented to protect user data and privacy.
-
 -   Features for preventing and reporting inappropriate behavior during online interactions should be included.
 
 **4.  Emergency Exit:**
