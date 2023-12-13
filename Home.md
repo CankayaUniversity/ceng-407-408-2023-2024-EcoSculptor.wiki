@@ -27,4 +27,4 @@ The game will end if one or more species disappear.
 
 - ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Literature-Review)
 
-- ## [SRS Document](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/SRS-Document)
+- ## [Software Requirements Specification (SRS) Document](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Software-Requirements-Specification-Document)
