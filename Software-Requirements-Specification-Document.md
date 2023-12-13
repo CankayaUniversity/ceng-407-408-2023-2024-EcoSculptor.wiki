@@ -234,30 +234,20 @@ tutorial and a help menu for guidance.
 The user interface will be worked on Unity. The game's user interface
 has been designed with a focus on user-friendliness and simplicity.
 
-In Figure 1, the main menu presents options such as "New Game", "Load
-Game", "Settings" and "Exit Game" Figure 2 showcases the "Settings"
-screen, where players can easily adjust parameters like "Music Volume",
-"Resolution", and "Display Mode". Moving on to Figure 3, the "Game Play"
-screen provides a clear layout. The top of the screen displays
-information about resources and specialized tiles. At the bottom left,
-users can find the "timeline" and "minimap", while the bottom right
-showcases population details for each animal species. Additional
-functionalities are conveniently located at the screen's bottom,
-featuring "Animals Button", "Tiles Button", and "Player Abilities
-Button". Selecting one of these buttons reveals corresponding options
-labeled "Selected Button Options", enabling players to seamlessly add
-new objects to the ecosystem.
+In Figure 1, the main menu presents options such as "New Game", "Load Game", "Settings" and "Exit Game”. Figure 2 showcases the “Settings” screen, where players can easily adjust parameters like “Music Volume”, “Resolution”, and “Display Mode”. In Figure 3, the in-game settings menu features options such as “Music Volume”, “Resolution”, “Display Mode”, along with buttons for “Save”, “Cancel”, and “Quit Game”. Moving on to Figure 4, the “Game Play” screen provides a clear layout. The top of the screen displays information about resources and specialized tiles. At the bottom left, users can find the “timeline” and “minimap”, while the bottom right showcases population details for each animal species. Additional functionalities are conveniently located at the screen's bottom, featuring “Animals Button”, “Tiles Button”, and “Player Abilities Button”. Selecting one of these buttons reveals corresponding options labeled “Selected Button Options”, enabling players to seamlessly add new objects to the ecosystem.
 
-<br>![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/4c82b2ec-9a89-46cb-8f8c-6e7072728ad9)
+<br>![Main Menu](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/ff160066-700e-4a2e-9c80-13e5ebd379f8)
 <br>_**Figure 1:** Main Menu of EcoSculptor [2]_ 
 
 
-<br>![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/66c4af6b-9ef6-4835-9687-2066ae9c6b4f)
-<br>_**Figure 2:** Settings of EcoSculptor [2]_ 
+<br>![Settings](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/702a9b83-8185-4e25-a731-b8697a89e760)
+<br>_**Figure 2:** Settings Menu of EcoSculptor [2]_ 
 
-<br>![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/db3de2a4-04bf-4116-abaa-23b4dca5e533)
-<br>_**Figure 3:** User Interface of EcoSculptor [2]_ 
+<br>![In Game Settings Menu](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/96f2c5eb-9770-43e5-8776-b34c06d5bdf8)
+<br>_**Figure 3:** In-Game Settings Menu of EcoSculptor [2]_ 
 
+<br>![UI of EcoSculptor](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/6a67ea66-1828-4dbd-bc0d-48c9c076acc2)
+<br>_**Figure 4:** User Interface of EcoSculptor [2]_ 
 ### 4.1.2. Hardware Interfaces 
 
 EcoSculptor games will utilize standard PC controls and hardware
