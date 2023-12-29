@@ -157,7 +157,7 @@ The envisioned visual direction for our game leans towards a rustic and natural 
 
 This picture shows that we will be looking at the map from above and indicates our desire to use a structure similar to the buttons at the bottom(can be seen in figure 1).
 
-![](Aspose.Words.c19eacd1-aa60-4f9c-854a-26e8f6895476.002.png)
+![](https://img.itch.zone/aW1hZ2UvODMxNTIxLzQ2NTk3NjAucG5n/original/VunT3M.png)
 
 **Figure 2:** User Interface of EcoSculptor [2]
 
