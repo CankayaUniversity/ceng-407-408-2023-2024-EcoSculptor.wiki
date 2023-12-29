@@ -151,7 +151,7 @@ The feedback loop in EcoSculptor ensures a balanced gameplay experience. Positiv
 The envisioned visual direction for our game leans towards a rustic and natural theme. This design choice aligns with the gameplay seamlessly. Our intention is to steer clear of artificial elements and focus solely on natural aesthetics. While there is a singular level in the game, we plan to introduce diverse environmental designs within this natural context. For instance, the level may incorporate variations such as different types of landscapes, enhancing the overall visual richness.
 
 ## <a name="_awm98n6qfdsf"></a>10.2. Reference Art
-![](Aspose.Words.c19eacd1-aa60-4f9c-854a-26e8f6895476.001.png)
+![](https://vids.superworldbox.com/img/screenshots2/06.png)
 
 **Figure 1:** User Interface of EcoSculptor [1]
 
