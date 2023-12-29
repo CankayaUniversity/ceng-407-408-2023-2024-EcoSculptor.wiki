@@ -42,7 +42,7 @@
 
 [7.1.3. Reward System / Achievements](#_rr3vabihpvuj)
 
-[**8. Feedback and Internal Economy Worksheet and Checklist**](#_drxz29gci5b0)
+[**8. Feedback and Internal Economy Worksheet and Checklist**](#_drxz29gci5b1)
 
 [**9. Feedback and Balance Worksheet and Checklist**](#_drxz29gci5b0)
 
@@ -142,7 +142,7 @@ In EcoSculptor, players must manage the stability of the ecosystem with two prim
 ### <a name="_rr3vabihpvuj"></a>7.1.3. Reward System / Achievements
 In EcoSculptor, the reward system centers around the collection of Essence. Players are rewarded with Life Essence when animals reproduce, predators hunt successfully, and prey feed on natural sources. Elemental Essence is collected from the remains of dead animals and past natural disasters. As players progress, they use Life Essence to create new species and Elemental Essence to shape the environment. Successfully managing the ecosystem and overcoming challenges leads to achievements, reinforcing the player's ability to maintain balance and vitality in the evolving ecosystem.
 
-#8. Feedback and Internal Economy Worksheet and Checklist
+# <a name="_drxz29gci5b1"></a>8. Feedback and Internal Economy Worksheet and Checklist
 In EcoSculptor, Life Essence and Elemental Essence serve as primary resources within the internal economy. These resources provide a mix of positive and negative feedback, contributing to the game's balance and engagement. Life Essence and Elemental Essence offer positive feedback, enabling players to shape the ecosystem. In contrast, maintaining ecosystem stability functions more like a counter, representing negative feedback. Players must actively manage population levels to prevent instability and potential collapse.
 # <a name="_drxz29gci5b0"></a>9. Feedback and Balance Worksheet and Checklist
 The feedback loop in EcoSculptor ensures a balanced gameplay experience. Positive feedback arises from utilizing Life Essence and Elemental Essence to create and shape the ecosystem. Negative feedback, represented by the ecosystem stability counter, highlights the need for players to manage population levels. Successfully balancing these elements allows players to progress positively in the game, avoiding negative states such as ecosystem collapse due to imbalances in population dynamics.
