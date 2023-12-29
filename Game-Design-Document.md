@@ -1,86 +1,86 @@
 <a name="_a3m6b3netzlg"></a>Contents
 
-[**1. Vision, Scope And Goal of Project	2**](#_q18t15cyhk7v)**
+[**1. Vision, Scope And Goal of Project**](#_q18t15cyhk7v)
 
-[1.1. Vision	2](#_a4c745ksx9c6)
+[1.1. Vision](#_a4c745ksx9c6)
 
-[1.2. Scope	2](#_vjpbvd7mbuhx)
+[1.2. Scope](#_vjpbvd7mbuhx)
 
-[1.3. Goal	2](#_w7xep13cq99)
+[1.3. Goal](#_w7xep13cq99)
 
-[1.4. Why we chose GDD?	2](#_1k38tw7rzy9j)
+[1.4. Why we chose GDD?](#_1k38tw7rzy9j)
 
-[**2. Team Goals / Participations / Contributions	2**](#_vlaob21gsh3u)
+[**2. Team Goals / Participations / Contributions**](#_vlaob21gsh3u)
 
-[**3. Key requirements summary	3**](#_4suwbf49z658)
+[**3. Key requirements summary**](#_4suwbf49z658)
 
-[3.1. Design	3](#_6mv13gia5fyv)
+[3.1. Design](#_6mv13gia5fyv)
 
-[3.2. Technology	3](#_60u6xlq8ch4l)
+[3.2. Technology](#_60u6xlq8ch4l)
 
-[3.3. Timeframe	3](#_hv09mv97ah4j)
+[3.3. Timeframe](#_hv09mv97ah4j)
 
-[**4. Concept Summary	3**](#_6ogrrzez4r73)
+[**4. Concept Summary**](#_6ogrrzez4r73)
 
-[4.1. Gameplay Hook	3](#_mpkgglfx9m70)
+[4.1. Gameplay Hook](#_mpkgglfx9m70)
 
-[4.2. Genre & Theme	4](#_qzh3ujv06vnu)
+[4.2. Genre & Theme](#_qzh3ujv06vnu)
 
-[4.3. Platform	4](#_ce2ynntkdk90)
+[4.3. Platform](#_ce2ynntkdk90)
 
-[**5. Target Audience / Market Analysis	4**](#_4p4gambkjcd8)
+[**5. Target Audience / Market Analysis**](#_4p4gambkjcd8)
 
-[**6. Game Setting / Story	4**](#_awsc20cdpb5u)
+[**6. Game Setting / Story**](#_awsc20cdpb5u)
 
-[**7. Gameplay System	4**](#_xvnvclik503z)
+[**7. Gameplay System**](#_xvnvclik503z)
 
-[7.1. Description of Core Gameplay	4](#_5qp030r5fdz1)
+[7.1. Description of Core Gameplay](#_5qp030r5fdz1)
 
-[7.1.1. Rules and Mechanics	4](#_4u6zskrnxc7l)
+[7.1.1. Rules and Mechanics](#_4u6zskrnxc7l)
 
-[7.1.2. Gameplay Modes	5](#_xhc06hx64n21)
+[7.1.2. Gameplay Modes](#_xhc06hx64n21)
 
-[7.1.3. Reward System / Achievements	5](#_rr3vabihpvuj)
+[7.1.3. Reward System / Achievements](#_rr3vabihpvuj)
 
-[**8. Feedback and Internal Economy Worksheet and Checklist	5**](#_drxz29gci5b0)
+[**8. Feedback and Internal Economy Worksheet and Checklist**](#_drxz29gci5b0)
 
-[**9. Feedback and Balance Worksheet and Checklist	5**](#_drxz29gci5b0)
+[**9. Feedback and Balance Worksheet and Checklist**](#_drxz29gci5b0)
 
-[**10. Art Design (Visual and Audio)	6**](#_vjd0jpkuxdr)
+[**10. Art Design (Visual and Audio)**](#_vjd0jpkuxdr)
 
-[10.1. Visual Direction	6](#_rsytx1jilxka)
+[10.1. Visual Direction](#_rsytx1jilxka)
 
-[10.2. Reference Art	6](#_awm98n6qfdsf)
+[10.2. Reference Art](#_awm98n6qfdsf)
 
-[10.3. Environment Description	7](#_yyruuznx8qyf)
+[10.3. Environment Description](#_yyruuznx8qyf)
 
-[10.4. Game characters	7](#_k4rfewpk5cw4)
+[10.4. Game characters](#_k4rfewpk5cw4)
 
-[**11. User Interface Design for the target platform	8**](#_uqj9olemoo1y)
+[**11. User Interface Design for the target platform**](#_uqj9olemoo1y)
 
-[11.1. In-Game UI Design	8](#_a5xzgo9i1wmw)
+[11.1. In-Game UI Design](#_a5xzgo9i1wmw)
 
-[11.2. Out of Game UI Design	8](#_opzkhv2sygs)
+[11.2. Out of Game UI Design](#_opzkhv2sygs)
 
-[11.3. Control Design	11](#_tbo960apyalg)
+[11.3. Control Design](#_tbo960apyalg)
 
-[**12. Detail of the Technical Design	11**](#_9sxcbn8mpyhv)
+[**12. Detail of the Technical Design**](#_9sxcbn8mpyhv)
 
-[12.1. Requirements Analysis	11](#_qeek0d7h5tno)
+[12.1. Requirements Analysis](#_qeek0d7h5tno)
 
-[12.1.1. Technical Hardware	11](#_3ztmvx62fyjl)
+[12.1.1. Technical Hardware](#_3ztmvx62fyjl)
 
-[12.1.2. Technical Software	11](#_3rc9g68iow1z)
+[12.1.2. Technical Software](#_3rc9g68iow1z)
 
-[12.1.3. System Intelligence	11](#_m0dtb9lw3f7n)
+[12.1.3. System Intelligence](#_m0dtb9lw3f7n)
 
-[12.1.4. Data Management / Support	11](#_cydwldo7dlqg)
+[12.1.4. Data Management / Support](#_cydwldo7dlqg)
 
-[12.2. 3D Graphics	12](#_75k47381qgqs)
+[12.2. 3D Graphics](#_75k47381qgqs)
 
-[**12.3. Animations	12**](#_i9zz8c12nbai)
+[**12.3. Animations**](#_i9zz8c12nbai)
 
-[**13. References	12**](#_8u1hewl7uo5s)
+[**13. References**](#_8u1hewl7uo5s)
 1. # <a name="_q18t15cyhk7v"></a>Vision, Scope And Goal of Project
 ## <a name="_a4c745ksx9c6"></a>1.1. Vision
 EcoSculptor is a new 3D ecosystem simulation game inspired by successful titles like World Box, Black & White, and Pixel Survivors. The goal is to provide players with a realistic ecosystem experience by building a virtual world where they can interact with an advanced creature ecosystem using machine learning.
