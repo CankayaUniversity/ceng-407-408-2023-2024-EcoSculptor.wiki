@@ -172,7 +172,7 @@ The environmental elements include landscape materials tailored for a dynamic an
 In EcoSculptor, players assume the role of a god overseeing the ecosystem. There are no traditional main characters in the game, but players interact with various entities within the ecosystem, including prey and predators. 
 
 The player, embodying the role of a god, has the ability to influence and shape the ecosystem by creating and managing different species. These entities range from smaller prey animals to larger predators, each contributing to the balance of the ecosystem. The diversity of entities provides a dynamic and engaging experience as players observe how different species interact and evolve within the virtual world.
-1. # <a name="_uqj9olemoo1y"></a>User Interface Design for the target platform
+# <a name="_uqj9olemoo1y"></a>11. User Interface Design for the target platform
 ## <a name="_a5xzgo9i1wmw"></a>11.1. In-Game UI Design
 The elements that can be managed within the game are easily accessible and harmonize in terms of function and visuals. They are exciting and visually appealing. Interactive and non-interactive elements are situated in separate areas. Clickable elements are strategically positioned where the player interacts most frequently. On the screen, there are resources, map, time indicator, live counts, and clickable elements. Resources are positioned at the top of the screen and serve an informative purpose. The map and time elements reside in the lower left corner of the screen with less interaction. Clickable elements are centered at the bottom of the screen, where they are interacted with more frequently. The live count is located at the bottom right (can be seen in figure 3).
 
@@ -200,7 +200,7 @@ Out of Game UI Design has four main options available on the menu: "New Game" fo
 
 The game controls are designed for both mouse and keyboard interaction. For camera movement, players can utilize the WASD keys on the keyboard or the middle button of the mouse. The WASD keys enable fluid camera navigation, while the middle mouse button can also be employed for the same purpose. Selection is facilitated by using the left-click, allowing players to interact with in-game elements. To cancel a selected operation, players can simply use the right-click function, providing an intuitive and responsive control scheme for a seamless gaming experience.
 
-1. # <a name="_9sxcbn8mpyhv"></a>Detail of the Technical Design
+# <a name="_9sxcbn8mpyhv"></a>12. Detail of the Technical Design
 ## <a name="_qeek0d7h5tno"></a>12.1. Requirements Analysis
 ### <a name="_3ztmvx62fyjl"></a>12.1.1. Technical Hardware  
 This game is primarily designed to be played on PC and requires two important hardware components, CPU and GPU. These components play an important role in ensuring smooth gameplay. Considering that our game is an ecosystem simulation, a mid-range CPU and GPU will be sufficient for optimal performance.
@@ -213,14 +213,14 @@ This game integrates artificial intelligence and employs machine learning for th
 ### <a name="_cydwldo7dlqg"></a>12.1.4. Data Management / Support
 The game includes a save option that allows players to preserve any ongoing progress. This feature enables players to pick up the game from their last point when they return, ensuring a seamless continuation of their gameplay.
 ## <a name="_75k47381qgqs"></a>12.2. 3D Graphics
-`	`We chose for 3D graphics in the game as they are better suited for simulation, providing a more realistic portrait of ecosystem life. Additionally, the use of 3D graphics improves the visual appeal of the game, creating a stunning and exciting environment. This decision aims to attract players and immerse them more deeply into the gaming experience.
+We chose for 3D graphics in the game as they are better suited for simulation, providing a more realistic portrait of ecosystem life. Additionally, the use of 3D graphics improves the visual appeal of the game, creating a stunning and exciting environment. This decision aims to attract players and immerse them more deeply into the gaming experience.
 ## <a name="_i9zz8c12nbai"></a>12.3. Animations
-`	`Unity offers a user-friendly and intuitive animation system for character animation, making it easy to understand and implement animations seamlessly. Furthermore, Unity provides the flexibility to create cutscenes, offering the potential for their incorporation in future updates to enhance the overall gaming experience.
+Unity offers a user-friendly and intuitive animation system for character animation, making it easy to understand and implement animations seamlessly. Furthermore, Unity provides the flexibility to create cutscenes, offering the potential for their incorporation in future updates to enhance the overall gaming experience.
 
 
 
 
-1. # <a name="_8u1hewl7uo5s"></a>References
+# <a name="_8u1hewl7uo5s"></a>13. References
 [1] WorldBox, 2023. [Online]. Available: <https://vids.superworldbox.com/img/screenshots2/06.png>.  [Accessed 29 December 2023].
 
 [2] Ecosim. [Online]. Available: <https://artyomg.itch.io/ecosim>. [Accessed 29 December 2023].
