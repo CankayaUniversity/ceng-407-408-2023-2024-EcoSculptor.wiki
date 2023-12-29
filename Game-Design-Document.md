@@ -152,14 +152,12 @@ The envisioned visual direction for our game leans towards a rustic and natural 
 
 ## <a name="_awm98n6qfdsf"></a>10.2. Reference Art
 ![](https://vids.superworldbox.com/img/screenshots2/06.png)
-
-**Figure 1:** The Source of Inspiration for EcoSculptor [1]
+_**Figure 1:** The Source of Inspiration for EcoSculptor [1]_
 
 This picture shows that we will be looking at the map from above and indicates our desire to use a structure similar to the buttons at the bottom(can be seen in figure 1).
 
 ![](https://img.itch.zone/aW1hZ2UvODMxNTIxLzQ2NTk3NjAucG5n/original/VunT3M.png)
-
-**Figure 2:** The Source of Inspiration for EcoSculptor [2]
+_**Figure 2:** The Source of Inspiration for EcoSculptor [2]_
 
 This picture is an example of how we can play the game from which perspective(can be seen in figure 2).
 
@@ -177,8 +175,7 @@ The player, embodying the role of a god, has the ability to influence and shape 
 The elements that can be managed within the game are easily accessible and harmonize in terms of function and visuals. They are exciting and visually appealing. Interactive and non-interactive elements are situated in separate areas. Clickable elements are strategically positioned where the player interacts most frequently. On the screen, there are resources, map, time indicator, live counts, and clickable elements. Resources are positioned at the top of the screen and serve an informative purpose. The map and time elements reside in the lower left corner of the screen with less interaction. Clickable elements are centered at the bottom of the screen, where they are interacted with more frequently. The live count is located at the bottom right (can be seen in figure 3).
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/6a67ea66-1828-4dbd-bc0d-48c9c076acc2)
-
-**Figure 3:** User Interface of EcoSculptor [3]
+_**Figure 3:** User Interface of EcoSculptor [3]_
 
 
 ## <a name="_opzkhv2sygs"></a>11.2. Out of Game UI Design
@@ -186,16 +183,13 @@ The elements that can be managed within the game are easily accessible and harmo
 Out of Game UI Design has four main options available on the menu: "New Game" for initiating a new session, "Load Game" for resuming from a previous save, "Settings" for customization, and "Exit Game" for closure. Within the Settings menu, adjustments can be made to the "Music Volume" and the preferred screen "Resolution" can be selected. Changes can be preserved by clicking "Save" or discarded by choosing "Cancel" (can be seen in figure 4, 5 and 6).
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/ff160066-700e-4a2e-9c80-13e5ebd379f8)
-
-**Figure 4:** Main Menu of EcoSculptor [3]
+_**Figure 4:** Main Menu of EcoSculptor [3]_
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/96f2c5eb-9770-43e5-8776-b34c06d5bdf8)
-
-**Figure 5:** In-Game Settings Menu of EcoSculptor [3]
+_**Figure 5:** In-Game Settings Menu of EcoSculptor [3]_
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/702a9b83-8185-4e25-a731-b8697a89e760)
-
-**Figure 6:** Settings Menu of EcoSculptor [3]
+_**Figure 6:** Settings Menu of EcoSculptor [3]_
 ## <a name="_tbo960apyalg"></a>11.3. Control Design
 
 The game controls are designed for both mouse and keyboard interaction. For camera movement, players can utilize the WASD keys on the keyboard or the middle button of the mouse. The WASD keys enable fluid camera navigation, while the middle mouse button can also be employed for the same purpose. Selection is facilitated by using the left-click, allowing players to interact with in-game elements. To cancel a selected operation, players can simply use the right-click function, providing an intuitive and responsive control scheme for a seamless gaming experience.
