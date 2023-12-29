@@ -34,13 +34,13 @@
 
 [**7. Gameplay System**](#_xvnvclik503z)
 
-[7.1. Description of Core Gameplay](#_5qp030r5fdz1)
+>[7.1. Description of Core Gameplay](#_5qp030r5fdz1)
 
-[7.1.1. Rules and Mechanics](#_4u6zskrnxc7l)
+>>[7.1.1. Rules and Mechanics](#_4u6zskrnxc7l)
 
-[7.1.2. Gameplay Modes](#_xhc06hx64n21)
+>>[7.1.2. Gameplay Modes](#_xhc06hx64n21)
 
-[7.1.3. Reward System / Achievements](#_rr3vabihpvuj)
+>>[7.1.3. Reward System / Achievements](#_rr3vabihpvuj)
 
 [**8. Feedback and Internal Economy Worksheet and Checklist**](#_drxz29gci5b1)
 
@@ -48,37 +48,37 @@
 
 [**10. Art Design (Visual and Audio)**](#_vjd0jpkuxdr)
 
-[10.1. Visual Direction](#_rsytx1jilxka)
+>[10.1. Visual Direction](#_rsytx1jilxka)
 
-[10.2. Reference Art](#_awm98n6qfdsf)
+>[10.2. Reference Art](#_awm98n6qfdsf)
 
-[10.3. Environment Description](#_yyruuznx8qyf)
+>[10.3. Environment Description](#_yyruuznx8qyf)
 
-[10.4. Game characters](#_k4rfewpk5cw4)
+>[10.4. Game characters](#_k4rfewpk5cw4)
 
 [**11. User Interface Design for the target platform**](#_uqj9olemoo1y)
 
-[11.1. In-Game UI Design](#_a5xzgo9i1wmw)
+>[11.1. In-Game UI Design](#_a5xzgo9i1wmw)
 
-[11.2. Out of Game UI Design](#_opzkhv2sygs)
+>[11.2. Out of Game UI Design](#_opzkhv2sygs)
 
-[11.3. Control Design](#_tbo960apyalg)
+>[11.3. Control Design](#_tbo960apyalg)
 
 [**12. Detail of the Technical Design**](#_9sxcbn8mpyhv)
 
-[12.1. Requirements Analysis](#_qeek0d7h5tno)
+>[12.1. Requirements Analysis](#_qeek0d7h5tno)
 
-[12.1.1. Technical Hardware](#_3ztmvx62fyjl)
+>>[12.1.1. Technical Hardware](#_3ztmvx62fyjl)
 
-[12.1.2. Technical Software](#_3rc9g68iow1z)
+>>[12.1.2. Technical Software](#_3rc9g68iow1z)
 
-[12.1.3. System Intelligence](#_m0dtb9lw3f7n)
+>>[12.1.3. System Intelligence](#_m0dtb9lw3f7n)
 
-[12.1.4. Data Management / Support](#_cydwldo7dlqg)
+>>[12.1.4. Data Management / Support](#_cydwldo7dlqg)
 
-[12.2. 3D Graphics](#_75k47381qgqs)
+>[12.2. 3D Graphics](#_75k47381qgqs)
 
-[**12.3. Animations**](#_i9zz8c12nbai)
+>[12.3. Animations](#_i9zz8c12nbai)
 
 [**13. References**](#_8u1hewl7uo5s)
 # <a name="_q18t15cyhk7v"></a>1. Vision, Scope And Goal of Project
