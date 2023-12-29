@@ -217,7 +217,7 @@ Unity offers a user-friendly and intuitive animation system for character animat
 # <a name="_8u1hewl7uo5s"></a>13. References
 [1] WorldBox, 2023. [Online]. Available: <https://vids.superworldbox.com/img/screenshots2/06.png>.  [Accessed 29 December 2023].
 
-[2] Ecosim. [Online]. Available: <https://artyomg.itch.io/ecosim>. [Accessed 29 December 2023].
+[2] Ecosim. [Online]. Available: <https://img.itch.zone/aW1hZ2UvODMxNTIxLzQ2NTk3NjAucG5n/original/VunT3M.png>. [Accessed 29 December 2023].
 
 [3] Canva, 2023. [Online]. Available: [https://www.canva.com](https://www.canva.com/tr_tr/)  [Accessed 15 November 2023].
 
