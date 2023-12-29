@@ -2,31 +2,31 @@
 
 [**1. Vision, Scope And Goal of Project**](#_q18t15cyhk7v)
 
-[1.1. Vision](#_a4c745ksx9c6)
+>[1.1. Vision](#_a4c745ksx9c6)
 
-[1.2. Scope](#_vjpbvd7mbuhx)
+>[1.2. Scope](#_vjpbvd7mbuhx)
 
-[1.3. Goal](#_w7xep13cq99)
+>[1.3. Goal](#_w7xep13cq99)
 
-[1.4. Why we chose GDD?](#_1k38tw7rzy9j)
+>[1.4. Why we chose GDD?](#_1k38tw7rzy9j)
 
 [**2. Team Goals / Participations / Contributions**](#_vlaob21gsh3u)
 
 [**3. Key requirements summary**](#_4suwbf49z658)
 
-[3.1. Design](#_6mv13gia5fyv)
+>[3.1. Design](#_6mv13gia5fyv)
 
-[3.2. Technology](#_60u6xlq8ch4l)
+>[3.2. Technology](#_60u6xlq8ch4l)
 
-[3.3. Timeframe](#_hv09mv97ah4j)
+>[3.3. Timeframe](#_hv09mv97ah4j)
 
 [**4. Concept Summary**](#_6ogrrzez4r73)
 
-[4.1. Gameplay Hook](#_mpkgglfx9m70)
+>[4.1. Gameplay Hook](#_mpkgglfx9m70)
 
-[4.2. Genre & Theme](#_qzh3ujv06vnu)
+>[4.2. Genre & Theme](#_qzh3ujv06vnu)
 
-[4.3. Platform](#_ce2ynntkdk90)
+>[4.3. Platform](#_ce2ynntkdk90)
 
 [**5. Target Audience / Market Analysis**](#_4p4gambkjcd8)
 
