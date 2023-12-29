@@ -81,7 +81,7 @@
 [**12.3. Animations**](#_i9zz8c12nbai)
 
 [**13. References**](#_8u1hewl7uo5s)
-1. # <a name="_q18t15cyhk7v"></a>Vision, Scope And Goal of Project
+# <a name="_q18t15cyhk7v"></a>1. Vision, Scope And Goal of Project
 ## <a name="_a4c745ksx9c6"></a>1.1. Vision
 EcoSculptor is a new 3D ecosystem simulation game inspired by successful titles like World Box, Black & White, and Pixel Survivors. The goal is to provide players with a realistic ecosystem experience by building a virtual world where they can interact with an advanced creature ecosystem using machine learning.
 ## <a name="_vjpbvd7mbuhx"></a>1.2. Scope
@@ -91,7 +91,7 @@ EcoSculptor's purpose is to maintain a balanced 3D ecosystem by integrating inte
 
 ## <a name="_1k38tw7rzy9j"></a>1.4. Why we chose GDD?
 Creating a Game Design Document is crucial for a successful game project. It helps team members communicate better, stay organized, and make decisions effectively during development. Many successful game companies use this document, making it widely accepted in the industry. Therefore, we decided to go with a Game Design Document (GDD) instead of a Software Design Document (SDD).
-1. # <a name="_vlaob21gsh3u"></a>Team Goals / Participations / Contributions
+# <a name="_vlaob21gsh3u"></a>2. Team Goals / Participations / Contributions
 
 |**Team Members** |**Student ID**|**Role**|
 | :- | :- | :- |
@@ -104,7 +104,7 @@ Creating a Game Design Document is crucial for a successful game project. It hel
 
 
 
-1. # <a name="_4suwbf49z658"></a>Key requirements summary
+# <a name="_4suwbf49z658"></a>3. Key requirements summary
 ## <a name="_6mv13gia5fyv"></a>3.1. Design 
 To create the best design for our game, we need to explore existing games to gather ideas. Once we have this background, we can start forming our own design concept. By combining insights from our research and game pitch, we'll craft concept art and then move on to the prototype phase. During development, regular playtesting will be conducted to confirm that the game is functioning correctly and progressing according to our plan.
 
@@ -115,7 +115,7 @@ For our game development, we'll be utilizing Unity, a powerful software known fo
 We are operating within a two-semester time frame for our project, collaborating as students under the guidance of a teacher. The initial semester is designated for foundational tasks such as literature writing, creating the Software Requirements Specification (SRS), developing the Game Design Document (GDD), and setting up project-related websites. This phase involves thorough research and planning to establish a solid groundwork. 
 
 Moving into the second semester, our focus shifts towards the actual implementation of the project. During this period, we will be actively engaged in building the game using the Unity platform. This involves coding, integrating machine learning elements, and bringing together all necessary components. The last part of the second semester will be dedicated to comprehensive playtesting, ensuring that the game meets our expectations and functions seamlessly.
-1. # <a name="_6ogrrzez4r73"></a>Concept Summary
+# <a name="_6ogrrzez4r73"></a>4. Concept Summary
 ## <a name="_mpkgglfx9m70"></a>4.1. Gameplay Hook
 "EcoSculptor" introduces a 3D ecosystem simulation where players actively shape and evolve their environment. The gameplay centers on exploring the dynamic ecosystem, interacting with autonomous entities, and striving for system balance. Engaging in creative endeavors, players experiment with elements and observe the evolution of their crafted ecosystem.
 
@@ -124,14 +124,14 @@ Categorized as an simulation/strategy/educational/exploration/management/artific
 
 ## <a name="_ce2ynntkdk90"></a>4.3. Platform
 Designed for PC, "EcoSculptor" is a student project and won't be available on any commercial store.
-1. # <a name="_4p4gambkjcd8"></a>Target Audience / Market Analysis
+# <a name="_4p4gambkjcd8"></a>5. Target Audience / Market Analysis
 The EcoSculptor Game targets a diverse audience that includes gamers of all ages, simulation enthusiasts, nature lovers, developers, and individuals interested in the intersection of technology and environmental education.
-1. # <a name="_awsc20cdpb5u"></a>Game Setting / Story
+# <a name="_awsc20cdpb5u"></a>6. Game Setting / Story
 The game's environment takes place in a fully simulated region where artificial intelligence makes its own decisions. Since the ecosystem has a perishable structure, it must be constantly observed and controlled. The player tries to interact with the system and maintain order. The main thing is to keep the ecosystem alive despite everything.
-1. # <a name="_xvnvclik503z"></a>Gameplay System
+# <a name="_xvnvclik503z"></a>7. Gameplay System
 ## <a name="_5qp030r5fdz1"></a>7.1. Description of Core Gameplay
 ### <a name="_4u6zskrnxc7l"></a>7.1.1. Rules and Mechanics
-` `In EcoSculptor, players must manage the stability of the ecosystem with two primary resources: Life Essence and Elemental Essence. Life Essence is obtained through animals reproducing, predators hunting prey, and prey feeding on natural sources. Elemental Essence represents the raw power of the elements and is collected from dead animals becoming fossilized and past natural disasters. The mechanics in "EcoSculptor" involve using Life Essence to create diverse species of animals, carefully managing their populations, and utilizing Elemental Essence to shape the land, creating lakes, rivers, forests, and mountains. 
+In EcoSculptor, players must manage the stability of the ecosystem with two primary resources: Life Essence and Elemental Essence. Life Essence is obtained through animals reproducing, predators hunting prey, and prey feeding on natural sources. Elemental Essence represents the raw power of the elements and is collected from dead animals becoming fossilized and past natural disasters. The mechanics in "EcoSculptor" involve using Life Essence to create diverse species of animals, carefully managing their populations, and utilizing Elemental Essence to shape the land, creating lakes, rivers, forests, and mountains. 
 
 
 
@@ -142,11 +142,11 @@ The game's environment takes place in a fully simulated region where artificial 
 ### <a name="_rr3vabihpvuj"></a>7.1.3. Reward System / Achievements
 In EcoSculptor, the reward system centers around the collection of Essence. Players are rewarded with Life Essence when animals reproduce, predators hunt successfully, and prey feed on natural sources. Elemental Essence is collected from the remains of dead animals and past natural disasters. As players progress, they use Life Essence to create new species and Elemental Essence to shape the environment. Successfully managing the ecosystem and overcoming challenges leads to achievements, reinforcing the player's ability to maintain balance and vitality in the evolving ecosystem.
 
-1. # Feedback and Internal Economy Worksheet and Checklist
+#8. Feedback and Internal Economy Worksheet and Checklist
 In EcoSculptor, Life Essence and Elemental Essence serve as primary resources within the internal economy. These resources provide a mix of positive and negative feedback, contributing to the game's balance and engagement. Life Essence and Elemental Essence offer positive feedback, enabling players to shape the ecosystem. In contrast, maintaining ecosystem stability functions more like a counter, representing negative feedback. Players must actively manage population levels to prevent instability and potential collapse.
-1. # <a name="_drxz29gci5b0"></a>Feedback and Balance Worksheet and Checklist
+# <a name="_drxz29gci5b0"></a>9. Feedback and Balance Worksheet and Checklist
 The feedback loop in EcoSculptor ensures a balanced gameplay experience. Positive feedback arises from utilizing Life Essence and Elemental Essence to create and shape the ecosystem. Negative feedback, represented by the ecosystem stability counter, highlights the need for players to manage population levels. Successfully balancing these elements allows players to progress positively in the game, avoiding negative states such as ecosystem collapse due to imbalances in population dynamics.
-1. # <a name="_vjd0jpkuxdr"></a>Art Design (Visual and Audio)
+# <a name="_vjd0jpkuxdr"></a>10. Art Design (Visual and Audio)
 ## <a name="_rsytx1jilxka"></a>10.1. Visual Direction
 The envisioned visual direction for our game leans towards a rustic and natural theme. This design choice aligns with the gameplay seamlessly. Our intention is to steer clear of artificial elements and focus solely on natural aesthetics. While there is a singular level in the game, we plan to introduce diverse environmental designs within this natural context. For instance, the level may incorporate variations such as different types of landscapes, enhancing the overall visual richness.
 
