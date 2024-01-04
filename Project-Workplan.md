@@ -1,1 +1,1 @@
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/66387809/301f06a1-9fad-4e63-a2e8-a011da8b1c52)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/assets/63861431/dd9780e5-340e-4fd7-b14f-aba254c572d2)
