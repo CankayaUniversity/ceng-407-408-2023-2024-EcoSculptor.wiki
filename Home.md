@@ -32,3 +32,5 @@ The game will end if one or more species disappear.
 - ## [Game Design Document (GDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Game-Design-Document)
 
 - ## [Project Web Page](https://ozgundogan2000.wixsite.com/ecosculptor)
+
+- ## [Project Report PDF](https://drive.google.com/file/d/14kLW3BM6FG9R_-VtGyh9rs8_p7TAa7U0/view?usp=sharing)
