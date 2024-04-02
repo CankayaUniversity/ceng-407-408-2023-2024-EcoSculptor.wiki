@@ -1,138 +1,78 @@
-**ÇANKAYA UNIVERSITY**
+# Table of Contents
 
-**FACULTY OF ENGINEERING**
+[**1. Introduction**](#1-introduction)
 
-**COMPUTER ENGINEERING DEPARTMENT**
+>[1.1. Version Control](#11-version-control)
 
-**Test Plan, Test Design Specifications and Test Cases**
+>[1.2. Overview](#12-overview)
 
-**Version 1**
+>[1.3. Scope](#13-scope)
 
-**CENG 408**
+>[1.4. Terminology](#14-terminology)
 
-**Innovative System Design and Development II**
+[**2. Features To Be Tested**](#2-features-to-be-tested)
 
-**EcoSculptor**
+>[2.1. Graphical User Interface (GUI)](#21-graphical-user-interface-gui)
 
-Özgün DOĞAN - 201911024
+>[2.2. Game Play Mode](#22-game-play-mode)
 
-Emre ERİŞEN - 202011069
+[**3. Item Pass / Fail Criteria**](#3-item-pass--fail-criteria)
 
-Doğa Melis ERKE - 201911026
+>[3.1. Exit Criteria](#31-exit-criteria)
 
-Ege ÖZÇELİK - 201911049
+[**4. References**](#4-references)
 
-**Advisor:** Abdül Kadir Görür
+[**5. Test Design Specifications**](#5-test-design-specifications)
 
-Table of Contents
+>[5.1. Graphical User Interface (GUI)](#51-graphical-user-interface-gui)
 
-[**1\. Introduction 3**](#_wrrzeijg3n2p)
+>>[5.1.1. Subfeatures to be Tested](#511-subfeatures-to-be-tested)
 
-[1.1. Version Control 3](#_2pgh44e89yge)
+>>>[5.1.1.1 New Game(GPM.NG_BTN)](#5111-new-gamegpmng_btn)
 
-[1.2. Overview 3](#_81kctygf9g46)
+>>>[5.1.1.2 Load Game(GPM.LG_BTN)](#5112-load-gamegpmlg_btn)
 
-[1.3. Scope 3](#_o924yrjm2sft)
+>>>[5.1.1.3 Exit Game(GPM.EG_BTN)](#5113-exit-gamegpmeg_btn)
 
-[1.4. Terminology 3](#_mudprdaqgbyo)
+>>>[5.1.1.4 Settings(GPM.STNGS_BTN)](#5114-settingsgpmstngs_btn)
 
-[**2\. Features To Be Tested 4**](#_rz1s3vbusjrt)
+>>>[5.1.1.5 Music Volume(GPM.MV_SLDR)](#5115-music-volumegpmmv_sldr)
 
-[2.1. Graphical User Interface (GUI) 4](#_xy8btad7i7yt)
+>>>[5.1.1.6 Windowed(GPM.Windowed_CB)](#5116-windowedgpmwindowed_cb)
 
-[2.2. Game Play Mode 4](#_u9ahe9a25hxu)
+>>[5.1.2. Test Cases](#512-test-cases)
 
-[**3\. Item Pass / Fail Criteria 4**](#_gh3uytpjhgp)
+>[5.2. Game Play Mode(GPM)](#52-game-play-modegpm)
 
-[3.1. Exit Criteria 4](#_cm638ttkhahj)
+>>[5.2.1. Subfeatures to be Tested](#521-subfeatures-to-be-tested)
 
-[**4\. References 4**](#_2bj4elnzpjlr)
+>>>[5.2.1.1 Create Tile(GPM.CT_BTN)](#5211-create-tilegpmct_btn)
 
-[**5\. Test Design Specifications 5**](#_dsvfpb4o65wj)
+>>>[5.2.1.2 Animal Spawner(GPM.A_SPW)](#5212-animal-spawnergpma_spw)
 
-[5.1. Graphical User Interface (GUI) 5](#_cuq2ebrwo27q)
+>>>[5.2.1.3 Save Button(GPM.Save_BTN)](#5213-save-buttongpmsave_btn)
 
-[5.1.1. Subfeatures to be Tested 5](#_s49p6nseoynm)
+>>>[5.2.1.4 Cancel Button(GPM.Cancel_BTN)](#5214-cancel-buttongpmcancel_btn)
 
-[5.1.1.1 New Game(GPM.NG_BTN) 5](#_pmpjzkphx62c)
+>>>[5.2.1.5 Quit Game Button(GPM.QG_BTN)](#5215-quit-game-buttongpmqg_btn)
 
-[5.1.1.2 Load Game(GPM.LG_BTN) 5](#_aj5rwsmnypfh)
+>>>[5.2.1.6 Player Ability Button(GPM.PAB_BTN)](#5216-player-ability-buttongpmpab_btn)
 
-[5.1.1.3 Exit Game(GPM.EG_BTN) 5](#_bomt5tqx7v23)
+>>>[5.2.1.7 Pause Button(GPM.Pause_BTN)](#5217-pause-buttongpmpause_btn)
 
-[5.1.1.4 Settings(GPM.STNGS_BTN) 5](#_5rq1w48w17jc)
+>>>[5.2.1.8 Continue Button(GPM.Cont_BTN)](#5218-continue-buttongpmcont_btn)
 
-[5.1.1.5 Music Volume(GPM.MV_SLDR) 5](#_w6yrdhazg5ae)
+>>>[5.2.1.9 Resource Panel(GPM.R_P)](#5219-resource-panelgpmr_p)
 
-[5.1.1.6 Windowed(GPM.Windowed_CB) 6](#_l4f4ihqcuwvt)
+>>>[5.2.1.10 Animal Population Panel(GPM.AP_P)](#52110-animal-population-panelgpmap_p)
 
-[5.1.2. Test Cases 6](#_xnaaon9p1w4)
+>>>[5.2.1.11 Camera Movement(GPM.CM)](#52111-camera-movementgpmcm)
 
-[5.1.2.1. 6](#_z3sveag3aro2)
+>>[5.2.2. Test Cases](#522-test-cases)
 
-[5.1.2.2. 6](#_8i20spc8xjcc)
+[**6. Detailed Test Cases**](#6-detailed-test-cases)
 
-[5.1.2.3. 6](#_pitxbxgysyon)
-
-[5.1.2.4. 7](#_ff1q1gmtog1)
-
-[5.1.2.5 7](#_3t5s17pbd88v)
-
-[5.1.2.6. 7](#_9jvk2krpe8w9)
-
-[5.2. Game Play Mode(GPM) 7](#_a9m0p7ei9buk)
-
-[5.2.1. Subfeatures to be Tested 7](#_w2e78lq4tua6)
-
-[5.2.1.1 Create Tile(GPM.CT_BTN) 7](#_pli173pgetqc)
-
-[5.2.1.2 Animal Spawner(GPM.A_SPW) 8](#_mfjb00ggw6kk)
-
-[5.2.1.3 Save Button(GPM.Save_BTN) 8](#_9c56goe91ulk)
-
-[5.2.1.4 Cancel Button(GPM.Cancel_BTN) 8](#_f40vqhhxcyly)
-
-[5.2.1.5 Quit Game Button(GPM.QG_BTN) 8](#_b3pjktheq9sj)
-
-[5.2.1.6 Player Ability Button(GPM.PAB_BTN) 8](#_44oi4wkvuyx5)
-
-[5.2.1.7 Pause Button(GPM.Pause_BTN) 8](#_jfpomfgll904)
-
-[5.2.1.8 Continue Button(GPM.Cont_BTN) 8](#_lb91mqtn6hl2)
-
-[5.2.1.9 Resource Panel(GPM.R_P) 8](#_618adj5y7m97)
-
-[5.2.1.10 Animal Population Panel(GPM.AP_P) 8](#_3jwq9kxyxuuy)
-
-[5.2.1.11 Camera Movement(GPM.CM) 9](#_z16up1aqvmqr)
-
-[5.2.2. Test Cases 9](#_8rvi1w40zj3t)
-
-[5.2.2.1 9](#_r39emtdipokn)
-
-[5.2.2.2 9](#_dlga1n1wl5pp)
-
-[5.2.2.3 9](#_wuw9ymdgjdv5)
-
-[5.2.2.4 9](#_9b3evh8h8m3s)
-
-[5.2.2.5 10](#_jqp54zxh6by3)
-
-[5.2.2.6 10](#_adg57trlaav0)
-
-[5.2.2.7 10](#_9z4ssuzetxtz)
-
-[5.2.2.8 10](#_wxo6npsi6ln6)
-
-[5.2.2.9 11](#_r4rksjgdn92v)
-
-[5.2.2.10 11](#_dyqn1tpq98bq)
-
-[5.2.2.11 11](#_jiinmk3458qd)
-
-[**6\. Detailed Test Cases 12**](#_vnzqesbf34p9)
-
-# Introduction
+# 1. Introduction
 
 ## 1.1. Version Control
 
@@ -157,7 +97,7 @@ This document encapsulates the test plan for Ecosculptor, including the use case
 | GPM | Game Play Mode |
 | --- | --- |
 
-# Features To Be Tested
+# 2. Features To Be Tested
 
 This section provides brief descriptions of all significant features planned to be tested. A Test Design Specification will be added at the end of the document.
 
@@ -169,7 +109,7 @@ In this project, graphical user interface components are used. The GUI part is d
 
 This part includes the test cases and test plan of the gameplay. In this mode, the player has to manage the world and keep the ecosystem stable using his many powers.The testing of these actions are to be documented in this doc.
 
-# Item Pass / Fail Criteria
+# 3. Item Pass / Fail Criteria
 
 ## 3.1. Exit Criteria
 
@@ -179,15 +119,14 @@ This part includes the test cases and test plan of the gameplay. In this mode, t
 - Critical defects are addressed and resolved.
 - Performance quality tests meet or exceed predefined thresholds.
 
-# References
+# 4. References
 
 \[1\]<https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Software-Requirements-Specification-Document>
 
 \[2\]<https://github.com/CankayaUniversity/ceng-407-408-2023-2024-EcoSculptor/wiki/Game-Design-Document>
 
-#
 
-# Test Design Specifications
+# 5. Test Design Specifications
 
 ## 5.1. Graphical User Interface (GUI)
 
@@ -219,44 +158,30 @@ Windowed mode allows gamers to run applications or games within a window on your
 
 ### 5.1.2. Test Cases
 
-#### 5.1.2.1
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.NG_BTN** | 4.2.1 | H   | **Select the “New Game” button. After selecting, a new game will be loaded.** |
 | --- | --- | --- | --- |
-
-#### 5.1.2.2
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.LG_BTN** | 4.2.1 | H   | **Select the “Load Game” button. After selecting, the saved game will be loaded.** |
 | --- | --- | --- | --- |
 
-#### 5.1.2.3
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.EG_BTN** | 4.2.1 | M   | **Select the “Exit Game” button. After selecting, the game will be closed and the player will return to the desktop.** |
 | --- | --- | --- | --- |
-
-####
-
-#### 5.1.2.4
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.STNGS_BTN** | 4.2.1 | L   | **Select the “Settings” button. After selecting, the settings window will be opened.** |
 | --- | --- | --- | --- |
 
-#### 5.1.2.5
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.MV_SLDR** | 4.2.2 | L   | **Player adjusts music volume through the slider.** |
 | --- | --- | --- | --- |
-
-#### 5.1.2.6
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
@@ -313,77 +238,55 @@ Makes the player move around as pleased.
 
 ### 5.2.2. Test Cases
 
-#### 5.2.2.1
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.CT_BTN** | 4.2.3 | L   | **Provides tile catalog on click.** |
 | --- | --- | --- | --- |
-
-#### 5.2.2.2
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.A_SPW** | 4.2.3 | L   | **Animals spawn when specific conditions are met.** |
 | --- | --- | --- | --- |
 
-#### 5.2.2.3
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.Save_BTN** | 4.2.2 | L   | **When the "Save" button is clicked, the game will be saved.** |
 | --- | --- | --- | --- |
-
-#### 5.2.2.4
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.Cancel_BTN** | 4.2.2 | L   | **When the "Cancel" button is clicked, it will close the settings section.** |
 | --- | --- | --- | --- |
 
-#### 5.2.2.5
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.QG_BTN** | 4.2.2 | M   | **When the "Quit Game" button is clicked, the player will be directed to the main menu screen.** |
 | --- | --- | --- | --- |
-
-#### 5.2.2.6
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.PAB_BTN** | 4.2.3 | H   | **Click on the "player ability" button. A feature will be selected from the opened features window and the selected feature will be used in the game.** |
 | --- | --- | --- | --- |
 
-#### 5.2.2.7
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.Pause_BTN** | 4.2.3 | L   | **Select “Pause” button. After selecting, the simulation will be stopped.** |
 | --- | --- | --- | --- |
-
-#### 5.2.2.8
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.Cont_BTN** | 4.2.3 | L   | **Select “Continue” button. After selecting, the simulation will continue**. |
 | --- | --- | --- | --- |
 
-#### 5.2.2.9
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.R_P** | 4.2.3 | H   | Check the Resource Panel for usable resources. |
 | --- | --- | --- | --- |
 
-#### 5.2.2.10
-
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
 | **GPM.AP_P** | 4.2.3 | H   | Check the Animal Population Panel for animal count. |
 | --- | --- | --- | --- |
-
-#### 5.2.2.11
 
 | TC ID | Requirements | Priority | Scenario Description |
 | --- | --- | --- | --- |
@@ -404,7 +307,7 @@ Makes the player move around as pleased.
 | **GPM.CM.08** | 4.2.3 | H   | Scroll down to move to zoom out. |
 | --- | --- | --- | --- |
 
-# Detailed Test Cases
+# 6. Detailed Test Cases
 
 | **TC ID** | GPM.NG_BTN |
 | --- | --- |
