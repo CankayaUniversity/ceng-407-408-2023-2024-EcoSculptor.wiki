@@ -386,7 +386,7 @@ made.
 
 **Initial Step by Step Description:**
 
-1.  Resource Data: Players can review the "Resource Data" to see detailed information about life essence and elemental essence.
+1.  Resource Data: Players can review the "Resource Data" to see detailed information about elemental essence.
 2.  Each Animal Population Data: Players navigate to the "Each Animal Population Data" section, where they can obtain specific details on the quantity and distribution of each animal species within the game ecosystem.
 3.  Specialized Tiles Data: Users examine the "Specialized Tiles Data" to assess the categorization of each tile in the game as either special or regular, offering insights into the strategic significance of various areas.
 4.  Timeline & Minimap: The "Timeline & Minimap" feature allows players to keep track of their in-game progress and navigate the environment efficiently, ensuring they are aware of the broader game context.
