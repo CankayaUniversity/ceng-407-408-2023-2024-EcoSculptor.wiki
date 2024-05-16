@@ -468,7 +468,7 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Press the “w” button. |
-| Verify that the first camera is moved forward |
+| | Verify that the first camera is moved forward |
 | **Cleanup** | Exit |
 
 | **TC ID** | GPM.CM.02 |
@@ -480,7 +480,7 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Press the “s” button. |
-| Verify that the first camera is moved backward. |
+| | Verify that the first camera is moved backward. |
 | **Cleanup** | Exit |
 
 | **TC ID** | GPM.CM.03 |
@@ -492,7 +492,7 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Press the “d” button. |
-| Verify that the first camera is moved right. |
+| | Verify that the first camera is moved right. |
 | **Cleanup** | Exit |
 
 | **TC ID** | GPM.CM.04 |
@@ -504,7 +504,7 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Press the “a” button. |
-| Verify that the first camera is moved left. |
+| | Verify that the first camera is moved left. |
 | **Cleanup** | Exit |
 
 | **TC ID** | GPM.CM.05 |
@@ -516,7 +516,7 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Press the “q” button. |
-| Verify that the first camera is rotated right. |
+| | Verify that the first camera is rotated right. |
 | **Cleanup** | Exit |
 
 | **TC ID** | GPM.CM.06 |
@@ -528,7 +528,7 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Press the “e” button. |
-| Verify that the first camera is rotated left |
+| | Verify that the first camera is rotated left |
 | **Cleanup** | Exit |
 
 | **TC ID** | GPM.CM.07 |
@@ -540,7 +540,7 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Scroll the mouse wheel up. |
-| Verify that the first camera is zoomed in |
+| | Verify that the first camera is zoomed in |
 | **Cleanup** | Exit |
 
 | **TC ID** | GPM.CM.08 |
@@ -552,5 +552,5 @@ Makes the player move around as pleased.
 | **Dependency** | Gameplay mode should be started. |
 | **Setup** | Movement of the camera should be scripted. |
 | **Procedure** | Scroll the mouse wheel down. |
-| Verify that the first camera is zoomed out |
+| | Verify that the first camera is zoomed out |
 | **Cleanup** | Exit |
