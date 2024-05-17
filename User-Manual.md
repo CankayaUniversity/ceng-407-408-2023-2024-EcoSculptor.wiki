@@ -1,4 +1,4 @@
-Table Of Contents
+# **Table Of Contents**
 
 [**1\. What is EcoSculptor?**](#1-what-is-ecosculptor)
 
