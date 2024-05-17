@@ -53,10 +53,15 @@ Through the utilization of machine learning, the entities within this game will 
 # 3\. Installation
 
 **1.** Start your computer.
+
 **2.** Go to github.com and open “ceng-407-408-2023-2024-EcoSculptor” page. download the build of “EcoSculptor” by right clicking the build file.
+
 **3.** Double-click on the game icon.
+
 **4.** Follow the installation instructions on your screen.
+
 **5.** To start the game, navigate to the EcoSculptor program through your Start menu or double-click on the Game Tycoon icon on your desktop.
+
 
 # 4\. The Game Screen
 
