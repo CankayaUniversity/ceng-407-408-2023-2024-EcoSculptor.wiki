@@ -2,31 +2,31 @@ Table Of Contents
 
 [**1\. What is EcoSculptor?**](#what-is-ecosculptor)
 
-[**2\. System Requirements**](#_qk27jquxtqzv)
+[**2\. System Requirements**](#system-requirements)
 
-[2.1. Minimum System Requirements:](#_xkf1jx7e0pct)
+[2.1. Minimum System Requirements:](#21-minimum-system-requirements)
 
-[2.2. Recommended System Requirements:](#_40f8egjse86u)
+[2.2. Recommended System Requirements:](#22-recommended-system-requirements)
 
-[**3\. Installation**](#_ueqpsu2vpg17)
+[**3\. Installation**](#installation)
 
-[**4\. The Game Screen**](#_q101ifgou2pe)
+[**4\. The Game Screen**](#4-the-game-screen)
 
-[**5\. The Main Menu**](#_g6nrcurlcr53)
+[**5\. The Main Menu**](#5-the-main-menu)
 
-[**6\. Keyboard Buttons**](#_ei7ghgs3fav5)
+[**6\. Keyboard Buttons**](#keyboard-buttons)
 
-[**7\. Mouse Controls**](#_cgyx5gv8rgn5)
+[**7\. Mouse Controls**](#7-mouse-controls)
 
 User Manual
 
-# What is EcoSculptor?
+# 1\. What is EcoSculptor?
 
 EcoSculptor serves as an educational tool, offering a virtual environment where players can explore and understand the relationships between different components of an ecosystem. In contrast to conventional teaching methods that rely on static examples, our innovative approach to nature education is dynamic and engaging. Our game transforms the learning experience by enabling players to observe, interact, and experiment with nature in real time. With this virtual environment, participants gain a good understanding of the processes within the natural world.
 
 Through the utilization of machine learning, the entities within this game will show autonomous behavior, creating a dynamic and evolving ecosystem. The player, who is a powerful god, is entrusted with the task of growing and preserving a thriving ecosystem. The player can shape the land, create life, and maintain the balance of nature. The goal is to ensure the stability and harmony of this ecosystem for generations to come.
 
-# System Requirements
+# 2\. System Requirements
 
 ## 2.1. Minimum System Requirements
 
@@ -52,7 +52,7 @@ Through the utilization of machine learning, the entities within this game will 
 
 **Hard Disk Space:** 2GB
 
-# Installation
+# 3\. Installation
 
 **1.** Start your computer.
 **2.** Go to github.com and open “ceng-407-408-2023-2024-EcoSculptor” page. download the build of “EcoSculptor” by right clicking the build file.
@@ -85,7 +85,7 @@ Finally, on the top center, we can see the amount of elemental essence available
 
 **Exit Game:** This option, typically found on the main menu or title screen, allows you to completely close the game application. It terminates the game process and returns you to your desktop or operating system environment.
 
-# Keyboard Buttons
+# 6\. Keyboard Buttons
 
 1. **W Key:** Press the “w” button to move the camera up.
 2. **S Key:** Press the “s” button to move the camera down.
