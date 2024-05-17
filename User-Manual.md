@@ -1,24 +1,22 @@
 Table Of Contents
 
-[**1\. What is EcoSculptor?**](#what-is-ecosculptor)
+[**1\. What is EcoSculptor?**](#1-what-is-ecosculptor)
 
-[**2\. System Requirements**](#system-requirements)
+[**2\. System Requirements**](#2-system-requirements)
 
 [2.1. Minimum System Requirements:](#21-minimum-system-requirements)
 
 [2.2. Recommended System Requirements:](#22-recommended-system-requirements)
 
-[**3\. Installation**](#installation)
+[**3\. Installation**](#3-installation)
 
 [**4\. The Game Screen**](#4-the-game-screen)
 
 [**5\. The Main Menu**](#5-the-main-menu)
 
-[**6\. Keyboard Buttons**](#keyboard-buttons)
+[**6\. Keyboard Buttons**](#6-keyboard-buttons)
 
 [**7\. Mouse Controls**](#7-mouse-controls)
-
-User Manual
 
 # 1\. What is EcoSculptor?
 
