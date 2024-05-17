@@ -1,6 +1,6 @@
 Table Of Contents
 
-[**1\. What is EcoSculptor?**](#_5tgxzv91n1v4)
+[**1\. What is EcoSculptor?**](#what-is-ecosculptor)
 
 [**2\. System Requirements**](#_qk27jquxtqzv)
 
